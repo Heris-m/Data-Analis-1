@@ -1,0 +1,501 @@
+order_tgl,kota,provinsi,merk,jumlah,harga_item
+2019-10-24,Jakarta Selatan,DKI Jakarta,MERK_R,2,604000
+2019-11-03,Jakarta Utara,DKI Jakarta,MERK_C,8,1045000
+2019-08-19,Jakarta Barat,DKI Jakarta,MERK_A,4,205000
+2019-10-16,Jakarta Timur,DKI Jakarta,MERK_R,2,4475000
+2019-07-16,Jakarta Utara,DKI Jakarta,MERK_C,4,520000
+2019-11-04,Jakarta Barat,DKI Jakarta,MERK_C,1,1465000
+2019-09-26,Surakarta,Jawa Tengah,MERK_S,2,205000
+2019-12-30,Jakarta Barat,DKI Jakarta,MERK_S,32,450000
+2019-11-24,Tangerang,Banten,MERK_H,2,149000
+2019-08-19,Denpasar,Bali,MERK_R,6,1045000
+2019-09-19,Jakarta Utara,DKI Jakarta,MERK_H,1,604000
+2019-10-29,Tangerang,Banten,MERK_L,3,2200000
+2019-10-21,Jakarta Utara,DKI Jakarta,MERK_P,4,1745000
+2019-12-18,Jakarta Selatan,DKI Jakarta,MERK_A,12,695000
+2019-08-05,Tangerang,Banten,MERK_S,1,904000
+2019-07-04,Surabaya,Jawa Timur,MERK_J,10,740000
+2019-11-11,Surakarta,Jawa Tengah,MERK_L,1,1748000
+2019-07-07,Jakarta Pusat,DKI Jakarta,MERK_C,4,1395000
+2019-12-13,Bogor,Jawa Barat,MERK_R,6,740000
+2019-09-11,Jakarta Selatan,DKI Jakarta,MERK_S,12,520000
+2019-10-31,Bandung,Jawa Barat,MERK_W,24,113000
+2019-07-10,Jakarta Pusat,DKI Jakarta,MERK_J,10,740000
+2019-10-17,Yogyakarta,Yogyakarta,MERK_H,6,1045000
+2019-10-07,Bogor,Jawa Barat,MERK_C,12,520000
+2019-07-04,Jakarta Selatan,DKI Jakarta,MERK_S,12,310000
+2019-10-15,Bogor,Jawa Barat,MERK_W,96,607000
+2019-11-26,Bandung,Jawa Barat,MERK_J,1,219000
+2019-11-19,Jakarta Utara,DKI Jakarta,MERK_B,10,149000
+2019-11-22,Jakarta Selatan,DKI Jakarta,MERK_S,18,1150000
+2019-07-25,Jakarta Timur,DKI Jakarta,MERK_P,36,79000
+2019-11-01,Malang,Jawa Timur,MERK_J,100,639000
+2019-10-22,Jakarta Pusat,DKI Jakarta,MERK_S,3,1745000
+2019-09-09,Jakarta Selatan,DKI Jakarta,MERK_P,100,26000
+2019-12-02,Jakarta Barat,DKI Jakarta,MERK_J,4,740000
+2019-12-29,Bandung,Jawa Barat,MERK_S,2,520000
+2019-11-12,Jakarta Timur,DKI Jakarta,MERK_W,4,303000
+2019-10-01,Yogyakarta,Yogyakarta,MERK_R,4,1325000
+2019-12-19,Jakarta Selatan,DKI Jakarta,MERK_S,4,1325000
+2019-11-11,Tangerang,Banten,MERK_B,3,450000
+2019-11-11,Jakarta Utara,DKI Jakarta,MERK_L,10,590000
+2019-08-18,Jakarta Pusat,DKI Jakarta,MERK_P,1,113000
+2019-09-05,Bekasi,Jawa Barat,MERK_S,12,695000
+2019-11-14,Depok,Jawa Barat,MERK_P,3,695000
+2019-11-21,Jakarta Barat,DKI Jakarta,MERK_H,8,1745000
+2019-10-22,Surabaya,Jawa Timur,MERK_W,12,1045000
+2019-12-03,Jakarta Utara,DKI Jakarta,MERK_R,12,450000
+2019-10-25,Bekasi,Jawa Barat,MERK_H,1,240000
+2019-12-10,Bekasi,Jawa Barat,MERK_S,2,1745000
+2019-07-05,Jakarta Selatan,DKI Jakarta,MERK_L,1,2900000
+2019-12-10,Jakarta Utara,DKI Jakarta,MERK_C,10,310000
+2019-12-05,Surakarta,Jawa Tengah,MERK_C,1,1164000
+2019-12-29,Bekasi,Jawa Barat,MERK_C,12,159000
+2019-10-31,Jakarta Timur,DKI Jakarta,MERK_A,1,1325000
+2019-10-10,Malang,Jawa Timur,MERK_A,12,450000
+2019-10-22,Surakarta,Jawa Tengah,MERK_B,6,1045000
+2019-10-16,Jakarta Utara,DKI Jakarta,MERK_B,10,695000
+2019-12-12,Jakarta Selatan,DKI Jakarta,MERK_A,1,1325000
+2019-10-08,Yogyakarta,Yogyakarta,MERK_A,2,3144000
+2019-11-29,Jakarta Selatan,DKI Jakarta,MERK_H,2,289000
+2019-10-11,Jakarta Selatan,DKI Jakarta,MERK_A,4,904000
+2019-07-16,Tangerang,Banten,MERK_H,5,240000
+2019-09-06,Bekasi,Jawa Barat,MERK_L,20,590000
+2019-12-26,Jakarta Timur,DKI Jakarta,MERK_P,12,747000
+2019-12-11,Bogor,Jawa Barat,MERK_H,72,376000
+2019-10-23,Jakarta Utara,DKI Jakarta,MERK_C,1,740000
+2019-11-27,Bogor,Jawa Barat,MERK_P,96,884000
+2019-10-03,Jakarta Selatan,DKI Jakarta,MERK_H,2,1745000
+2019-12-22,Jakarta Pusat,DKI Jakarta,MERK_H,1,450000
+2019-08-05,Tangerang,Banten,MERK_A,4,1325000
+2019-08-13,Jakarta Selatan,DKI Jakarta,MERK_W,4,1325000
+2019-11-05,Bogor,Jawa Barat,MERK_H,4,1465000
+2019-10-06,Jakarta Pusat,DKI Jakarta,MERK_B,2,5945000
+2019-07-26,Jakarta Selatan,DKI Jakarta,MERK_S,2,2200000
+2019-08-11,Jakarta Barat,DKI Jakarta,MERK_P,6,904000
+2019-09-25,Denpasar,Bali,MERK_R,12,590000
+2019-10-08,Jakarta Pusat,DKI Jakarta,MERK_P,2,747000
+2019-12-17,Jakarta Selatan,DKI Jakarta,MERK_S,2,740000
+2019-10-27,Malang,Jawa Timur,MERK_C,10,310000
+2019-09-22,Bogor,Jawa Barat,MERK_R,1,1745000
+2019-10-30,Tangerang,Banten,MERK_W,12,2200000
+2019-12-04,Bogor,Jawa Barat,MERK_H,1,747000
+2019-12-27,Jakarta Timur,DKI Jakarta,MERK_S,3,1465000
+2019-07-02,Jakarta Utara,DKI Jakarta,MERK_H,12,590000
+2019-11-29,Jakarta Selatan,DKI Jakarta,MERK_A,1,205000
+2019-09-03,Yogyakarta,Yogyakarta,MERK_B,8,310000
+2019-11-06,Surakarta,Jawa Tengah,MERK_A,1,2095000
+2019-11-01,Bekasi,Jawa Barat,MERK_S,12,450000
+2019-12-06,Tangerang,Banten,MERK_A,1,695000
+2019-12-29,Jakarta Barat,DKI Jakarta,MERK_A,1,1325000
+2019-12-27,Jakarta Pusat,DKI Jakarta,MERK_A,2,450000
+2019-09-26,Yogyakarta,Yogyakarta,MERK_P,24,904000
+2019-11-07,Malang,Jawa Timur,MERK_S,6,1325000
+2019-12-26,Jakarta Selatan,DKI Jakarta,MERK_H,48,747000
+2019-08-16,Tangerang,Banten,MERK_J,12,740000
+2019-08-02,Depok,Jawa Barat,MERK_R,1,310000
+2019-10-04,Jakarta Selatan,DKI Jakarta,MERK_W,2,1325000
+2019-09-18,Surakarta,Jawa Tengah,MERK_H,1,1045000
+2019-07-25,Surabaya,Jawa Timur,MERK_W,6,1045000
+2019-11-26,Jakarta Utara,DKI Jakarta,MERK_P,24,149000
+2019-12-18,Jakarta Utara,DKI Jakarta,MERK_R,1,904000
+2019-12-16,Tangerang,Banten,MERK_W,4,747000
+2019-11-29,Jakarta Selatan,DKI Jakarta,MERK_P,6,450000
+2019-10-28,Surakarta,Jawa Tengah,MERK_S,1,873000
+2019-12-24,Bogor,Jawa Barat,MERK_R,10,450000
+2019-10-15,Jakarta Selatan,DKI Jakarta,MERK_L,1,590000
+2019-11-14,Surakarta,Jawa Tengah,MERK_A,1,4195000
+2019-10-07,Jakarta Selatan,DKI Jakarta,MERK_A,24,205000
+2019-08-12,Jakarta Pusat,DKI Jakarta,MERK_W,6,904000
+2019-08-08,Jakarta Pusat,DKI Jakarta,MERK_P,24,113000
+2019-08-29,Surakarta,Jawa Tengah,MERK_R,5,747000
+2019-09-15,Malang,Jawa Timur,MERK_A,8,1745000
+2019-10-22,Tangerang,Banten,MERK_H,2,747000
+2019-07-18,Yogyakarta,Yogyakarta,MERK_L,10,590000
+2019-12-15,Jakarta Utara,DKI Jakarta,MERK_P,1,205000
+2019-09-16,Jakarta Timur,DKI Jakarta,MERK_R,1,2095000
+2019-09-25,Denpasar,Bali,MERK_A,10,299000
+2019-10-20,Jakarta Selatan,DKI Jakarta,MERK_B,1,450000
+2019-10-27,Depok,Jawa Barat,MERK_A,4,695000
+2019-08-04,Jakarta Selatan,DKI Jakarta,MERK_S,12,159000
+2019-10-27,Depok,Jawa Barat,MERK_W,2,2445000
+2019-10-23,Jakarta Selatan,DKI Jakarta,MERK_C,2,1745000
+2019-10-06,Depok,Jawa Barat,MERK_C,1,747000
+2019-12-15,Jakarta Selatan,DKI Jakarta,MERK_S,3,1745000
+2019-09-29,Bogor,Jawa Barat,MERK_R,10,590000
+2019-11-22,Jakarta Pusat,DKI Jakarta,MERK_P,12,450000
+2019-08-30,Denpasar,Bali,MERK_S,12,450000
+2019-12-22,Malang,Jawa Timur,MERK_C,1,450000
+2019-12-15,Jakarta Pusat,DKI Jakarta,MERK_C,3,1500000
+2019-11-29,Bekasi,Jawa Barat,MERK_C,4,534000
+2019-12-31,Jakarta Utara,DKI Jakarta,MERK_J,1,149000
+2019-07-11,Jakarta Selatan,DKI Jakarta,MERK_A,600,264000
+2019-07-18,Jakarta Barat,DKI Jakarta,MERK_S,6,1150000
+2019-12-18,Yogyakarta,Yogyakarta,MERK_R,48,639000
+2019-12-30,Malang,Jawa Timur,MERK_C,4,1465000
+2019-10-28,Jakarta Pusat,DKI Jakarta,MERK_P,4,1745000
+2019-07-18,Jakarta Selatan,DKI Jakarta,MERK_A,1,747000
+2019-11-03,Malang,Jawa Timur,MERK_P,1,450000
+2019-10-22,Jakarta Barat,DKI Jakarta,MERK_B,18,1024000
+2019-08-19,Denpasar,Bali,MERK_S,12,695000
+2019-11-17,Bogor,Jawa Barat,MERK_R,4,310000
+2019-07-04,Jakarta Selatan,DKI Jakarta,MERK_R,6,904000
+2019-12-16,Jakarta Pusat,DKI Jakarta,MERK_C,2,310000
+2019-12-30,Surabaya,Jawa Timur,MERK_H,12,240000
+2019-12-08,Jakarta Selatan,DKI Jakarta,MERK_H,4,2200000
+2019-07-07,Surakarta,Jawa Tengah,MERK_H,4,590000
+2019-11-08,Yogyakarta,Yogyakarta,MERK_S,1,1745000
+2019-08-28,Bekasi,Jawa Barat,MERK_A,24,240000
+2019-12-11,Surakarta,Jawa Tengah,MERK_S,12,310000
+2019-07-14,Semarang,Jawa Tengah,MERK_B,12,604000
+2019-08-12,Jakarta Selatan,DKI Jakarta,MERK_R,1,2900000
+2019-10-21,Jakarta Pusat,DKI Jakarta,MERK_S,24,205000
+2019-12-26,Jakarta Selatan,DKI Jakarta,MERK_S,2,240000
+2019-12-29,Bandung,Jawa Barat,MERK_C,2,310000
+2019-11-05,Yogyakarta,Yogyakarta,MERK_C,12,310000
+2019-12-11,Jakarta Pusat,DKI Jakarta,MERK_J,7,740000
+2019-10-15,Jakarta Selatan,DKI Jakarta,MERK_P,8,604000
+2019-12-23,Yogyakarta,Yogyakarta,MERK_S,29,310000
+2019-12-30,Malang,Jawa Timur,MERK_R,12,740000
+2019-12-18,Jakarta Selatan,DKI Jakarta,MERK_P,1,205000
+2019-12-24,Jakarta Utara,DKI Jakarta,MERK_J,10,740000
+2019-10-07,Jakarta Pusat,DKI Jakarta,MERK_W,6,520000
+2019-07-31,Bekasi,Jawa Barat,MERK_C,12,159000
+2019-12-02,Jakarta Barat,DKI Jakarta,MERK_P,6,590000
+2019-12-18,Surakarta,Jawa Tengah,MERK_P,6,747000
+2019-10-20,Jakarta Pusat,DKI Jakarta,MERK_A,1,1325000
+2019-12-22,Malang,Jawa Timur,MERK_P,12,747000
+2019-11-26,Bandung,Jawa Barat,MERK_S,12,450000
+2019-11-15,Malang,Jawa Timur,MERK_S,4,1325000
+2019-08-19,Yogyakarta,Yogyakarta,MERK_R,1,1045000
+2019-12-08,Surakarta,Jawa Tengah,MERK_R,1,1045000
+2019-10-09,Bogor,Jawa Barat,MERK_A,36,240000
+2019-11-25,Jakarta Selatan,DKI Jakarta,MERK_L,4,1325000
+2019-12-17,Tangerang,Banten,MERK_S,6,310000
+2019-09-11,Jakarta Utara,DKI Jakarta,MERK_L,1,590000
+2019-10-01,Denpasar,Bali,MERK_B,3,1745000
+2019-12-23,Purwokerto,Jawa Tengah,MERK_S,2,240000
+2019-09-02,Surakarta,Jawa Tengah,MERK_R,5,3494000
+2019-07-14,Malang,Jawa Timur,MERK_B,20,159000
+2019-11-17,Jakarta Selatan,DKI Jakarta,MERK_H,1,1500000
+2019-09-26,Jakarta Selatan,DKI Jakarta,MERK_J,20,740000
+2019-12-15,Jakarta Utara,DKI Jakarta,MERK_S,8,159000
+2019-11-04,Surakarta,Jawa Tengah,MERK_P,2,1458000
+2019-12-08,Jakarta Pusat,DKI Jakarta,MERK_A,1,205000
+2019-11-26,Jakarta Utara,DKI Jakarta,MERK_A,7,159000
+2019-11-20,Jakarta Utara,DKI Jakarta,MERK_P,3,520000
+2019-09-10,Denpasar,Bali,MERK_R,6,747000
+2019-12-13,Jakarta Pusat,DKI Jakarta,MERK_A,1,450000
+2019-12-05,Jakarta Timur,DKI Jakarta,MERK_H,192,660000
+2019-12-20,Bogor,Jawa Barat,MERK_H,4,1745000
+2019-11-24,Jakarta Pusat,DKI Jakarta,MERK_B,1,1500000
+2019-10-29,Yogyakarta,Yogyakarta,MERK_B,2,884000
+2019-11-17,Tangerang,Banten,MERK_H,3,1745000
+2019-12-16,Jakarta Barat,DKI Jakarta,MERK_W,25,159000
+2019-11-29,Jakarta Selatan,DKI Jakarta,MERK_S,1,205000
+2019-07-15,Yogyakarta,Yogyakarta,MERK_H,12,590000
+2019-11-10,Jakarta Pusat,DKI Jakarta,MERK_C,6,2200000
+2019-11-17,Bogor,Jawa Barat,MERK_S,4,747000
+2019-11-08,Surakarta,Jawa Tengah,MERK_C,2,747000
+2019-12-12,Bogor,Jawa Barat,MERK_W,24,450000
+2019-07-31,Jakarta Timur,DKI Jakarta,MERK_A,1,747000
+2019-11-11,Bogor,Jawa Barat,MERK_W,25,159000
+2019-09-19,Jakarta Utara,DKI Jakarta,MERK_C,3,310000
+2019-08-21,Bekasi,Jawa Barat,MERK_J,10,740000
+2019-12-12,Depok,Jawa Barat,MERK_A,3,303000
+2019-07-31,Jakarta Barat,DKI Jakarta,MERK_A,1,590000
+2019-11-05,Jakarta Selatan,DKI Jakarta,MERK_P,1,590000
+2019-12-23,Jakarta Selatan,DKI Jakarta,MERK_A,2,1745000
+2019-12-11,Yogyakarta,Yogyakarta,MERK_L,10,590000
+2019-07-14,Jakarta Timur,DKI Jakarta,MERK_S,12,590000
+2019-08-09,Yogyakarta,Yogyakarta,MERK_R,2,345000
+2019-09-26,Yogyakarta,Yogyakarta,MERK_R,6,1745000
+2019-08-15,Jakarta Selatan,DKI Jakarta,MERK_H,12,1045000
+2019-10-23,Jakarta Utara,DKI Jakarta,MERK_C,1,695000
+2019-08-01,Jakarta Barat,DKI Jakarta,MERK_R,2,345000
+2019-12-05,Jakarta Pusat,DKI Jakarta,MERK_H,4,1325000
+2019-09-10,Jakarta Pusat,DKI Jakarta,MERK_R,10,79000
+2019-12-25,Yogyakarta,Yogyakarta,MERK_A,3,205000
+2019-10-22,Yogyakarta,Yogyakarta,MERK_S,2,159000
+2019-08-07,Jakarta Barat,DKI Jakarta,MERK_R,25,159000
+2019-10-31,Malang,Jawa Timur,MERK_H,2,747000
+2019-07-04,Jakarta Barat,DKI Jakarta,MERK_L,2,450000
+2019-11-13,Jakarta Barat,DKI Jakarta,MERK_S,4,2095000
+2019-07-15,Jakarta Selatan,DKI Jakarta,MERK_S,24,450000
+2019-08-06,Tangerang,Banten,MERK_L,12,590000
+2019-07-31,Jakarta Selatan,DKI Jakarta,MERK_P,24,205000
+2019-11-28,Bandung,Jawa Barat,MERK_A,6,450000
+2019-10-14,Jakarta Utara,DKI Jakarta,MERK_B,12,450000
+2019-09-26,Bekasi,Jawa Barat,MERK_W,25,159000
+2019-08-08,Jakarta Selatan,DKI Jakarta,MERK_R,1,2987000
+2019-12-04,Bekasi,Jawa Barat,MERK_J,20,740000
+2019-12-29,Yogyakarta,Yogyakarta,MERK_A,4,205000
+2019-10-23,Yogyakarta,Yogyakarta,MERK_C,30,264000
+2019-07-18,Jakarta Barat,DKI Jakarta,MERK_J,10,740000
+2019-12-17,Tangerang,Banten,MERK_S,5,1500000
+2019-11-27,Bandung,Jawa Barat,MERK_C,48,149000
+2019-12-13,Jakarta Pusat,DKI Jakarta,MERK_S,4,240000
+2019-10-21,Surakarta,Jawa Tengah,MERK_A,4,583000
+2019-12-15,Jakarta Selatan,DKI Jakarta,MERK_L,2,590000
+2019-07-18,Jakarta Selatan,DKI Jakarta,MERK_S,3,1745000
+2019-12-02,Jakarta Barat,DKI Jakarta,MERK_C,24,79000
+2019-08-18,Jakarta Timur,DKI Jakarta,MERK_P,1,450000
+2019-12-16,Surakarta,Jawa Tengah,MERK_B,6,159000
+2019-08-02,Depok,Jawa Barat,MERK_S,8,590000
+2019-09-15,Surakarta,Jawa Tengah,MERK_W,1,904000
+2019-07-19,Jakarta Pusat,DKI Jakarta,MERK_P,2,2637000
+2019-10-08,Yogyakarta,Yogyakarta,MERK_R,6,1045000
+2019-08-02,Malang,Jawa Timur,MERK_J,10,740000
+2019-11-11,Denpasar,Bali,MERK_B,3,1745000
+2019-08-19,Purwokerto,Jawa Tengah,MERK_H,12,450000
+2019-11-26,Jakarta Selatan,DKI Jakarta,MERK_W,3,2900000
+2019-12-19,Surabaya,Jawa Timur,MERK_C,1,1465000
+2019-09-17,Jakarta Selatan,DKI Jakarta,MERK_R,10,590000
+2019-09-05,Tangerang,Banten,MERK_P,2,113000
+2019-10-11,Jakarta Pusat,DKI Jakarta,MERK_J,20,740000
+2019-07-26,Jakarta Selatan,DKI Jakarta,MERK_S,2,159000
+2019-10-20,Purwokerto,Jawa Tengah,MERK_A,24,604000
+2019-11-06,Semarang,Jawa Tengah,MERK_C,4,450000
+2019-07-14,Tangerang,Banten,MERK_S,1,1745000
+2019-11-11,Jakarta Utara,DKI Jakarta,MERK_B,2,1325000
+2019-08-08,Jakarta Selatan,DKI Jakarta,MERK_S,2,1465000
+2019-10-20,Jakarta Timur,DKI Jakarta,MERK_P,1,149000
+2019-12-03,Tangerang,Banten,MERK_J,1,740000
+2019-07-25,Jakarta Selatan,DKI Jakarta,MERK_C,1,1745000
+2019-08-21,Jakarta Utara,DKI Jakarta,MERK_J,10,740000
+2019-11-24,Purwokerto,Jawa Tengah,MERK_S,10,240000
+2019-11-04,Jakarta Barat,DKI Jakarta,MERK_B,3,884000
+2019-10-30,Jakarta Pusat,DKI Jakarta,MERK_R,1,4475000
+2019-11-20,Bogor,Jawa Barat,MERK_S,1,3494000
+2019-09-11,Jakarta Selatan,DKI Jakarta,MERK_W,2,3494000
+2019-12-31,Jakarta Selatan,DKI Jakarta,MERK_P,2,149000
+2019-10-07,Bogor,Jawa Barat,MERK_W,4,1500000
+2019-08-29,Jakarta Barat,DKI Jakarta,MERK_P,12,450000
+2019-07-29,Jakarta Barat,DKI Jakarta,MERK_A,1,2795000
+2019-10-29,Jakarta Selatan,DKI Jakarta,MERK_W,6,1045000
+2019-12-03,Tangerang,Banten,MERK_J,10,740000
+2019-12-26,Jakarta Selatan,DKI Jakarta,MERK_W,8,1024000
+2019-10-16,Jakarta Timur,DKI Jakarta,MERK_L,10,590000
+2019-11-01,Denpasar,Bali,MERK_R,6,1045000
+2019-07-17,Depok,Jawa Barat,MERK_B,25,159000
+2019-09-11,Tangerang,Banten,MERK_S,1,695000
+2019-11-07,Jakarta Selatan,DKI Jakarta,MERK_A,12,303000
+2019-12-05,Depok,Jawa Barat,MERK_R,12,450000
+2019-07-21,Surakarta,Jawa Tengah,MERK_L,3,590000
+2019-10-11,Jakarta Pusat,DKI Jakarta,MERK_J,20,740000
+2019-07-22,Jakarta Utara,DKI Jakarta,MERK_B,2,310000
+2019-12-30,Jakarta Barat,DKI Jakarta,MERK_C,12,149000
+2019-12-20,Jakarta Pusat,DKI Jakarta,MERK_R,12,904000
+2019-10-30,Jakarta Pusat,DKI Jakarta,MERK_S,4,1395000
+2019-08-30,Jakarta Timur,DKI Jakarta,MERK_S,3,520000
+2019-08-13,Malang,Jawa Timur,MERK_C,1,520000
+2019-08-11,Depok,Jawa Barat,MERK_P,40,904000
+2019-10-25,Malang,Jawa Timur,MERK_P,12,695000
+2019-11-03,Jakarta Barat,DKI Jakarta,MERK_W,22,113000
+2019-07-22,Jakarta Pusat,DKI Jakarta,MERK_S,5,86000
+2019-12-27,Jakarta Pusat,DKI Jakarta,MERK_A,1,695000
+2019-10-03,Yogyakarta,Yogyakarta,MERK_R,6,1745000
+2019-12-18,Tangerang,Banten,MERK_L,10,590000
+2019-11-03,Jakarta Selatan,DKI Jakarta,MERK_C,3,590000
+2019-12-12,Jakarta Selatan,DKI Jakarta,MERK_R,4,1500000
+2019-12-02,Tangerang,Banten,MERK_P,1,205000
+2019-07-05,Denpasar,Bali,MERK_R,6,2900000
+2019-08-02,Bogor,Jawa Barat,MERK_S,3,1045000
+2019-12-30,Surakarta,Jawa Tengah,MERK_C,5,2623000
+2019-12-13,Jakarta Timur,DKI Jakarta,MERK_W,6,2795000
+2019-07-02,Jakarta Pusat,DKI Jakarta,MERK_W,25,159000
+2019-10-07,Jakarta Selatan,DKI Jakarta,MERK_W,12,310000
+2019-07-14,Jakarta Selatan,DKI Jakarta,MERK_J,10,740000
+2019-12-18,Depok,Jawa Barat,MERK_C,2,1745000
+2019-10-17,Depok,Jawa Barat,MERK_B,12,149000
+2019-12-19,Jakarta Utara,DKI Jakarta,MERK_W,6,1045000
+2019-12-12,Jakarta Selatan,DKI Jakarta,MERK_W,2,695000
+2019-11-15,Malang,Jawa Timur,MERK_W,6,1745000
+2019-11-01,Surakarta,Jawa Tengah,MERK_P,2,205000
+2019-10-10,Bogor,Jawa Barat,MERK_H,6,1045000
+2019-07-02,Surakarta,Jawa Tengah,MERK_S,13,520000
+2019-10-11,Jakarta Utara,DKI Jakarta,MERK_A,24,205000
+2019-10-21,Yogyakarta,Yogyakarta,MERK_H,2,747000
+2019-11-27,Yogyakarta,Yogyakarta,MERK_W,24,904000
+2019-11-27,Bandung,Jawa Barat,MERK_H,1,1745000
+2019-10-13,Depok,Jawa Barat,MERK_P,1,2637000
+2019-10-14,Jakarta Pusat,DKI Jakarta,MERK_S,16,303000
+2019-12-26,Jakarta Utara,DKI Jakarta,MERK_A,16,604000
+2019-12-23,Jakarta Barat,DKI Jakarta,MERK_P,12,590000
+2019-12-03,Bekasi,Jawa Barat,MERK_B,4,1325000
+2019-11-28,Malang,Jawa Timur,MERK_B,84,1199000
+2019-12-17,Malang,Jawa Timur,MERK_S,12,740000
+2019-09-05,Tangerang,Banten,MERK_R,1,450000
+2019-08-07,Jakarta Pusat,DKI Jakarta,MERK_H,12,590000
+2019-10-18,Jakarta Selatan,DKI Jakarta,MERK_W,25,159000
+2019-10-07,Jakarta Selatan,DKI Jakarta,MERK_C,4,1395000
+2019-10-24,Malang,Jawa Timur,MERK_R,6,450000
+2019-10-21,Jakarta Pusat,DKI Jakarta,MERK_P,3,149000
+2019-12-02,Denpasar,Bali,MERK_P,1,6312000
+2019-12-01,Depok,Jawa Barat,MERK_C,1,113000
+2019-12-12,Jakarta Timur,DKI Jakarta,MERK_C,1,1465000
+2019-09-22,Jakarta Selatan,DKI Jakarta,MERK_W,4,1045000
+2019-08-07,Jakarta Utara,DKI Jakarta,MERK_S,8,590000
+2019-10-11,Jakarta Barat,DKI Jakarta,MERK_P,12,310000
+2019-08-09,Jakarta Barat,DKI Jakarta,MERK_J,2,740000
+2019-07-10,Tangerang,Banten,MERK_S,48,1325000
+2019-12-18,Surakarta,Jawa Tengah,MERK_C,5,303000
+2019-09-29,Bandung,Jawa Barat,MERK_B,1,590000
+2019-10-28,Bekasi,Jawa Barat,MERK_R,3,450000
+2019-12-19,Bandung,Jawa Barat,MERK_C,4,747000
+2019-11-21,Bogor,Jawa Barat,MERK_S,3,1500000
+2019-11-14,Yogyakarta,Yogyakarta,MERK_H,1,1500000
+2019-11-06,Jakarta Utara,DKI Jakarta,MERK_B,3,1745000
+2019-12-10,Jakarta Pusat,DKI Jakarta,MERK_H,1,450000
+2019-11-14,Yogyakarta,Yogyakarta,MERK_L,1,2200000
+2019-11-01,Jakarta Pusat,DKI Jakarta,MERK_S,8,303000
+2019-11-07,Bandung,Jawa Barat,MERK_A,3,289000
+2019-10-18,Jakarta Pusat,DKI Jakarta,MERK_S,8,303000
+2019-12-15,Bogor,Jawa Barat,MERK_P,2,590000
+2019-10-22,Jakarta Pusat,DKI Jakarta,MERK_H,24,590000
+2019-11-14,Jakarta Timur,DKI Jakarta,MERK_R,12,450000
+2019-11-03,Jakarta Selatan,DKI Jakarta,MERK_P,5,159000
+2019-11-21,Jakarta Selatan,DKI Jakarta,MERK_S,1,310000
+2019-09-08,Semarang,Jawa Tengah,MERK_P,4,205000
+2019-11-27,Purwokerto,Jawa Tengah,MERK_R,24,639000
+2019-12-18,Malang,Jawa Timur,MERK_S,1,86000
+2019-12-12,Semarang,Jawa Tengah,MERK_A,12,450000
+2019-08-01,Jakarta Pusat,DKI Jakarta,MERK_C,2,2987000
+2019-12-12,Jakarta Pusat,DKI Jakarta,MERK_P,2,590000
+2019-10-28,Surakarta,Jawa Tengah,MERK_L,3,303000
+2019-12-04,Bogor,Jawa Barat,MERK_P,24,159000
+2019-10-06,Jakarta Selatan,DKI Jakarta,MERK_B,2,450000
+2019-11-04,Jakarta Pusat,DKI Jakarta,MERK_P,1,904000
+2019-08-29,Jakarta Pusat,DKI Jakarta,MERK_J,10,740000
+2019-11-12,Jakarta Selatan,DKI Jakarta,MERK_S,2,1045000
+2019-09-30,Jakarta Pusat,DKI Jakarta,MERK_R,6,1045000
+2019-12-23,Yogyakarta,Yogyakarta,MERK_P,2,149000
+2019-09-22,Jakarta Utara,DKI Jakarta,MERK_B,1,1745000
+2019-12-31,Yogyakarta,Yogyakarta,MERK_L,2,590000
+2019-10-11,Jakarta Pusat,DKI Jakarta,MERK_H,4,1745000
+2019-12-16,Jakarta Barat,DKI Jakarta,MERK_A,1,1325000
+2019-09-22,Jakarta Barat,DKI Jakarta,MERK_W,6,450000
+2019-11-06,Malang,Jawa Timur,MERK_H,3,1045000
+2019-10-06,Jakarta Pusat,DKI Jakarta,MERK_R,12,904000
+2019-12-05,Jakarta Utara,DKI Jakarta,MERK_W,1,1745000
+2019-08-12,Jakarta Pusat,DKI Jakarta,MERK_P,6,747000
+2019-08-16,Bandung,Jawa Barat,MERK_L,2,2900000
+2019-09-17,Jakarta Utara,DKI Jakarta,MERK_W,3,450000
+2019-10-01,Yogyakarta,Yogyakarta,MERK_S,12,310000
+2019-12-05,Tangerang,Banten,MERK_S,24,740000
+2019-11-24,Jakarta Selatan,DKI Jakarta,MERK_P,1,1045000
+2019-12-16,Jakarta Pusat,DKI Jakarta,MERK_R,1,590000
+2019-10-27,Jakarta Pusat,DKI Jakarta,MERK_H,2,747000
+2019-10-31,Tangerang,Banten,MERK_C,48,149000
+2019-10-23,Jakarta Utara,DKI Jakarta,MERK_H,1,2200000
+2019-08-16,Jakarta Selatan,DKI Jakarta,MERK_S,1,113000
+2019-10-30,Jakarta Pusat,DKI Jakarta,MERK_C,2,904000
+2019-10-11,Tangerang,Banten,MERK_B,8,1325000
+2019-12-16,Surakarta,Jawa Tengah,MERK_S,12,740000
+2019-08-22,Yogyakarta,Yogyakarta,MERK_B,24,159000
+2019-12-17,Yogyakarta,Yogyakarta,MERK_W,4,2445000
+2019-09-30,Jakarta Pusat,DKI Jakarta,MERK_W,1,1045000
+2019-10-13,Yogyakarta,Yogyakarta,MERK_P,2,205000
+2019-08-18,Jakarta Utara,DKI Jakarta,MERK_S,12,310000
+2019-07-18,Tangerang,Banten,MERK_R,2,590000
+2019-11-12,Jakarta Timur,DKI Jakarta,MERK_B,6,747000
+2019-11-15,Depok,Jawa Barat,MERK_A,8,1325000
+2019-12-04,Bogor,Jawa Barat,MERK_C,12,240000
+2019-11-14,Purwokerto,Jawa Tengah,MERK_L,1,590000
+2019-07-10,Jakarta Timur,DKI Jakarta,MERK_S,12,520000
+2019-08-08,Jakarta Selatan,DKI Jakarta,MERK_L,10,590000
+2019-10-27,Depok,Jawa Barat,MERK_C,2,4475000
+2019-11-05,Purwokerto,Jawa Tengah,MERK_J,10,740000
+2019-12-04,Jakarta Selatan,DKI Jakarta,MERK_P,12,1045000
+2019-08-22,Bogor,Jawa Barat,MERK_S,24,520000
+2019-12-25,Jakarta Pusat,DKI Jakarta,MERK_S,1,450000
+2019-11-13,Bogor,Jawa Barat,MERK_S,12,520000
+2019-12-23,Surakarta,Jawa Tengah,MERK_W,1,8748000
+2019-11-20,Yogyakarta,Yogyakarta,MERK_S,6,1465000
+2019-08-25,Jakarta Utara,DKI Jakarta,MERK_L,2,590000
+2019-12-06,Surabaya,Jawa Timur,MERK_P,4,205000
+2019-11-28,Yogyakarta,Yogyakarta,MERK_W,12,303000
+2019-10-07,Bogor,Jawa Barat,MERK_S,4,1745000
+2019-11-11,Jakarta Pusat,DKI Jakarta,MERK_L,1,2095000
+2019-07-12,Surabaya,Jawa Timur,MERK_A,2,1325000
+2019-08-09,Jakarta Utara,DKI Jakarta,MERK_R,1,450000
+2019-10-18,Jakarta Selatan,DKI Jakarta,MERK_C,1,1465000
+2019-09-15,Malang,Jawa Timur,MERK_B,1,2987000
+2019-07-29,Denpasar,Bali,MERK_C,10,310000
+2019-12-23,Surakarta,Jawa Tengah,MERK_S,1,873000
+2019-07-12,Tangerang,Banten,MERK_R,12,590000
+2019-11-18,Tangerang,Banten,MERK_H,12,747000
+2019-09-09,Jakarta Timur,DKI Jakarta,MERK_S,24,303000
+2019-12-15,Bekasi,Jawa Barat,MERK_R,1,4475000
+2019-12-09,Malang,Jawa Timur,MERK_J,4,590000
+2019-11-21,Jakarta Pusat,DKI Jakarta,MERK_S,1,2200000
+2019-12-27,Jakarta Selatan,DKI Jakarta,MERK_H,1,1745000
+2019-09-03,Yogyakarta,Yogyakarta,MERK_A,120,159000
+2019-11-20,Jakarta Selatan,DKI Jakarta,MERK_H,1,747000
+2019-12-12,Bandung,Jawa Barat,MERK_H,4,149000
+2019-12-11,Yogyakarta,Yogyakarta,MERK_W,4,2095000
+2019-08-14,Tangerang,Banten,MERK_A,48,240000
+2019-07-07,Bogor,Jawa Barat,MERK_L,2,2900000
+2019-07-16,Bandung,Jawa Barat,MERK_A,2,1045000
+2019-12-04,Bogor,Jawa Barat,MERK_W,1,2445000
+2019-10-02,Bandung,Jawa Barat,MERK_J,100,639000
+2019-12-30,Surakarta,Jawa Tengah,MERK_A,24,240000
+2019-10-09,Malang,Jawa Timur,MERK_C,100,264000
+2019-11-25,Jakarta Selatan,DKI Jakarta,MERK_S,4,1395000
+2019-10-17,Semarang,Jawa Tengah,MERK_A,2,747000
+2019-12-10,Yogyakarta,Yogyakarta,MERK_W,12,590000
+2019-11-01,Bandung,Jawa Barat,MERK_H,48,660000
+2019-11-28,Jakarta Selatan,DKI Jakarta,MERK_L,1,2200000
+2019-09-06,Jakarta Utara,DKI Jakarta,MERK_S,4,1745000
+2019-08-11,Jakarta Pusat,DKI Jakarta,MERK_B,1,695000
+2019-12-23,Bogor,Jawa Barat,MERK_P,36,450000
+2019-12-09,Jakarta Utara,DKI Jakarta,MERK_L,10,590000
+2019-11-29,Jakarta Pusat,DKI Jakarta,MERK_A,1,1325000
+2019-09-30,Jakarta Utara,DKI Jakarta,MERK_S,12,450000
+2019-11-07,Malang,Jawa Timur,MERK_P,24,590000
+2019-11-04,Jakarta Barat,DKI Jakarta,MERK_A,2,240000
+2019-12-17,Jakarta Timur,DKI Jakarta,MERK_P,4,1045000
+2019-10-17,Tangerang,Banten,MERK_H,2,747000
+2019-12-06,Jakarta Timur,DKI Jakarta,MERK_R,3,1745000
+2019-12-11,Yogyakarta,Yogyakarta,MERK_C,2,747000
+2019-08-12,Bogor,Jawa Barat,MERK_B,4,695000
+2019-12-06,Jakarta Utara,DKI Jakarta,MERK_S,2,450000
+2019-12-18,Tangerang,Banten,MERK_S,1,1465000
+2019-07-28,Yogyakarta,Yogyakarta,MERK_B,4,695000
+2019-12-13,Jakarta Pusat,DKI Jakarta,MERK_S,1,1045000
+2019-12-08,Jakarta Barat,DKI Jakarta,MERK_R,12,450000
+2019-10-24,Jakarta Pusat,DKI Jakarta,MERK_S,12,520000
+2019-12-16,Jakarta Barat,DKI Jakarta,MERK_A,8,2795000
+2019-12-15,Jakarta Pusat,DKI Jakarta,MERK_J,12,590000
+2019-12-01,Jakarta Barat,DKI Jakarta,MERK_S,1,1745000
+2019-08-27,Jakarta Pusat,DKI Jakarta,MERK_J,1,1500000
+2019-11-26,Bandung,Jawa Barat,MERK_S,12,303000
+2019-08-09,Bandung,Jawa Barat,MERK_H,2,2095000
+2019-11-28,Yogyakarta,Yogyakarta,MERK_P,8,1045000
+2019-11-25,Yogyakarta,Yogyakarta,MERK_P,2,1045000
+2019-11-19,Jakarta Pusat,DKI Jakarta,MERK_C,1,747000
+2019-10-15,Yogyakarta,Yogyakarta,MERK_R,10,450000
+2019-12-27,Jakarta Barat,DKI Jakarta,MERK_S,12,450000
+2019-12-25,Jakarta Selatan,DKI Jakarta,MERK_S,2,1150000
+2019-08-12,Jakarta Utara,DKI Jakarta,MERK_H,1,590000
+2019-09-06,Depok,Jawa Barat,MERK_S,12,450000
+2019-10-06,Jakarta Pusat,DKI Jakarta,MERK_C,4,520000
+2019-07-30,Jakarta Selatan,DKI Jakarta,MERK_B,8,1325000
+2019-07-30,Jakarta Selatan,DKI Jakarta,MERK_R,10,747000
+2019-11-19,Jakarta Pusat,DKI Jakarta,MERK_W,24,113000
+2019-12-22,Bogor,Jawa Barat,MERK_P,12,149000
+2019-07-08,Jakarta Pusat,DKI Jakarta,MERK_A,2,1500000
+2019-09-30,Purwokerto,Jawa Tengah,MERK_B,72,264000
+2019-09-16,Bekasi,Jawa Barat,MERK_R,12,310000
+2019-11-07,Bekasi,Jawa Barat,MERK_B,10,695000
+2019-12-05,Jakarta Timur,DKI Jakarta,MERK_H,12,747000
+2019-09-18,Jakarta Timur,DKI Jakarta,MERK_S,2,4475000
+2019-10-06,Jakarta Selatan,DKI Jakarta,MERK_S,1,520000
+2019-09-30,Jakarta Barat,DKI Jakarta,MERK_C,12,159000
+2019-12-01,Jakarta Utara,DKI Jakarta,MERK_P,3,450000
+2019-08-04,Jakarta Selatan,DKI Jakarta,MERK_S,2,520000
+2019-12-02,Malang,Jawa Timur,MERK_A,12,450000
+2019-07-11,Jakarta Pusat,DKI Jakarta,MERK_C,24,1745000
+2019-10-21,Yogyakarta,Yogyakarta,MERK_R,2,1045000
+2019-08-23,Jakarta Barat,DKI Jakarta,MERK_P,12,1045000
+2019-10-20,Jakarta Selatan,DKI Jakarta,MERK_R,1,450000
