@@ -3,23 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GMV Analyst Dashboard - Retail Sales</title>
-    <!-- Tailwind CSS CDN -->
+    <title>Data Analyst Dashboard - Retail Sales Analytics</title>
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Chart.js CDN -->
+    <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <!-- PapaParse CDN for CSV parsing -->
+    <!-- PapaParse for CSV Uploads -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
     <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
-        body {
-            font-family: 'Inter', sans-serif;
-        }
+        body { font-family: 'Inter', sans-serif; }
         .active-tab {
-            border-bottom: 2px solid #3b82f6;
+            border-bottom: 2px solid #2563eb;
             color: #2563eb;
             font-weight: 600;
         }
@@ -31,21 +29,21 @@
     <header class="bg-slate-900 text-white shadow-md">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
             <div class="flex items-center gap-3">
-                <div class="p-2 bg-blue-600 rounded-lg">
-                    <i class="fa-solid me-1 fa-chart-column text-xl text-white"></i>
+                <div class="p-2.5 bg-blue-600 rounded-xl shadow-md">
+                    <i class="fa-solid fa-chart-column text-2xl text-white"></i>
                 </div>
                 <div>
-                    <h1 class="text-xl font-bold tracking-tight">Data Analis Dashboard</h1>
-                    <p class="text-xs text-slate-400">Analisis GMV Retail - Breakdown per Kota & Kuartal</p>
+                    <h1 class="text-xl font-bold tracking-tight">Data Analyst Dashboard</h1>
+                    <p class="text-xs text-slate-400">Analisis GMV Retail — Breakdown per Kota & Kuartal</p>
                 </div>
             </div>
             
-            <!-- File Upload & Sample Controls -->
+            <!-- File Controls -->
             <div class="flex flex-wrap items-center gap-2">
-                <button id="btnLoadSample" onclick="loadSampleData()" class="px-3 py-2 bg-slate-800 hover:bg-slate-700 text-xs font-medium rounded-lg border border-slate-700 transition flex items-center gap-2">
+                <button id="btnLoadSample" onclick="loadSampleData()" class="px-3.5 py-2 bg-slate-800 hover:bg-slate-700 text-xs font-medium rounded-lg border border-slate-700 transition flex items-center gap-2">
                     <i class="fa-solid fa-rotate-right text-blue-400"></i> Muat Data Contoh
                 </button>
-                <label class="px-3 py-2 bg-blue-600 hover:bg-blue-500 text-white text-xs font-medium rounded-lg cursor-pointer transition flex items-center gap-2 shadow-sm">
+                <label class="px-3.5 py-2 bg-blue-600 hover:bg-blue-500 text-white text-xs font-medium rounded-lg cursor-pointer transition flex items-center gap-2 shadow-sm">
                     <i class="fa-solid fa-upload"></i> Unggah CSV
                     <input type="file" id="csvFileInput" accept=".csv" class="hidden" onchange="handleFileUpload(event)">
                 </label>
@@ -59,32 +57,32 @@
         <!-- Top Controls Panel -->
         <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 mb-6">
             <div class="flex items-center justify-between mb-4 border-b border-slate-100 pb-3">
-                <h2 class="text-sm font-semibold text-slate-700 uppercase tracking-wider flex items-center gap-2">
-                    <i class="fa-solid fa-sliders text-blue-600"></i> Panel Filter Options (Event Listener Driven)
+                <h2 class="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center gap-2">
+                    <i class="fa-solid fa-sliders text-blue-600"></i> Filter Parameters (Auto Event Trigger)
                 </h2>
                 <span id="dataStatusBadge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-50 text-emerald-700 border border-emerald-200">
-                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Event Listener Active
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Active Dataset Loaded
                 </span>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Provinsi Selector Dropdown -->
                 <div>
-                    <label class="block text-xs font-semibold text-slate-600 uppercase mb-2">1. Provinsi</label>
-                    <select id="selectProvinsi" class="w-full bg-slate-50 border border-slate-300 text-slate-800 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 p-2.5 outline-none transition cursor-pointer">
+                    <label class="block text-xs font-semibold text-slate-600 uppercase mb-2">1. Pilih Provinsi</label>
+                    <select id="selectProvinsi" class="w-full bg-slate-50 border border-slate-300 text-slate-800 text-sm rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 p-2.5 outline-none transition cursor-pointer">
                         <!-- Populated dynamically -->
                     </select>
                 </div>
 
                 <!-- Kuartal Selector Options (Radio Group) -->
                 <div>
-                    <label class="block text-xs font-semibold text-slate-600 uppercase mb-2">2. Kuartal</label>
+                    <label class="block text-xs font-semibold text-slate-600 uppercase mb-2">2. Pilih Kuartal</label>
                     <div class="grid grid-cols-2 gap-2">
                         <label class="cursor-pointer">
                             <input type="radio" name="radioKuartal" value="Q3" class="peer hidden">
                             <div class="p-2.5 text-center text-sm font-medium rounded-lg border border-slate-300 peer-checked:border-blue-600 peer-checked:bg-blue-50 peer-checked:text-blue-700 text-slate-600 hover:bg-slate-50 transition flex items-center justify-center gap-2">
                                 <span>Kuartal 3 (Q3)</span>
-                                <span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-200 text-slate-600 peer-checked:bg-blue-200 peer-checked:text-blue-800">Bln 8-10</span>
+                                <span class="text-[10px] px-1.5 py-0.5 rounded bg-slate-200 text-slate-600 peer-checked:bg-blue-200 peer-checked:text-blue-800">Bln 7-9</span>
                             </div>
                         </label>
                         <label class="cursor-pointer">
@@ -98,158 +96,238 @@
                 </div>
 
                 <!-- Active Filter Summary Card -->
-                <div class="bg-blue-50/60 rounded-lg p-3 border border-blue-100 flex flex-col justify-between">
-                    <span class="text-xs font-semibold text-blue-900 uppercase">Parameter Filter Aktif</span>
+                <div class="bg-blue-50/70 rounded-lg p-3.5 border border-blue-100 flex flex-col justify-between">
+                    <span class="text-[11px] font-semibold text-blue-900 uppercase">Parameter Filter Aktif</span>
                     <div class="text-sm font-bold text-slate-800 mt-1" id="activeFilterLabel">
                         Loading...
                     </div>
                     <div class="text-[11px] text-slate-500 mt-1" id="activeFilterSub">
-                        Auto-updates on 'change' event listener
+                        Formula GMV = jumlah × harga_item
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- KPI Summary Cards -->
-        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
-            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-                <div class="flex justify-between items-start">
-                    <div>
-                        <p class="text-xs font-medium text-slate-500">Total GMV (Kuartal)</p>
-                        <h3 class="text-2xl font-bold text-slate-900 mt-1" id="kpiTotalGmv">Rp 0 M</h3>
-                    </div>
-                    <div class="p-2.5 bg-emerald-100 text-emerald-600 rounded-lg">
-                        <i class="fa-solid fa-rupiah-sign"></i>
-                    </div>
-                </div>
-            </div>
+        <!-- Dynamic Tabs Navigation -->
+        <div class="flex border-b border-slate-200 mb-6 gap-2">
+            <button id="tabBtnVisual" onclick="switchTab('visual')" class="py-2.5 px-5 text-sm font-medium active-tab transition flex items-center gap-2">
+                <i class="fa-solid fa-chart-column"></i> Stacked Chart Utama
+            </button>
+            <button id="tabBtnAnalysis" onclick="switchTab('analysis')" class="py-2.5 px-5 text-sm font-medium text-slate-500 hover:text-slate-700 transition flex items-center gap-2">
+                <i class="fa-solid fa-chart-pie"></i> Analisis Kuartal & Kota
+            </button>
+            <button id="tabBtnTable" onclick="switchTab('table')" class="py-2.5 px-5 text-sm font-medium text-slate-500 hover:text-slate-700 transition flex items-center gap-2">
+                <i class="fa-solid fa-database"></i> Inspektor Data
+            </button>
+        </div>
 
-            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-                <div class="flex justify-between items-start">
-                    <div>
-                        <p class="text-xs font-medium text-slate-500">Total Items Terjual</p>
-                        <h3 class="text-2xl font-bold text-slate-900 mt-1" id="kpiTotalItems">0</h3>
-                    </div>
-                    <div class="p-2.5 bg-blue-100 text-blue-600 rounded-lg">
-                        <i class="fa-solid fa-box text-lg"></i>
+        <!-- TAB 1: Stacked Chart Utama -->
+        <div id="tabContentVisual">
+            <!-- KPI Summary Cards -->
+            <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-xs font-medium text-slate-500">Total GMV (Kuartal)</p>
+                            <h3 class="text-2xl font-bold text-slate-900 mt-1" id="kpiTotalGmv">Rp 0 M</h3>
+                        </div>
+                        <div class="p-2.5 bg-emerald-100 text-emerald-600 rounded-lg">
+                            <i class="fa-solid fa-rupiah-sign"></i>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-                <div class="flex justify-between items-start">
-                    <div>
-                        <p class="text-xs font-medium text-slate-500">Jumlah Kota Aktif</p>
-                        <h3 class="text-2xl font-bold text-slate-900 mt-1" id="kpiCityCount">0</h3>
-                    </div>
-                    <div class="p-2.5 bg-indigo-100 text-indigo-600 rounded-lg">
-                        <i class="fa-solid fa-city text-lg"></i>
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-xs font-medium text-slate-500">Total Items Terjual</p>
+                            <h3 class="text-2xl font-bold text-slate-900 mt-1" id="kpiTotalItems">0</h3>
+                        </div>
+                        <div class="p-2.5 bg-blue-100 text-blue-600 rounded-lg">
+                            <i class="fa-solid fa-box text-lg"></i>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
-                <div class="flex justify-between items-start">
-                    <div>
-                        <p class="text-xs font-medium text-slate-500">Kota GMV Tertinggi</p>
-                        <h3 class="text-lg font-bold text-slate-900 mt-1 truncate max-w-[160px]" id="kpiTopCity">-</h3>
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-xs font-medium text-slate-500">Jumlah Kota Aktif</p>
+                            <h3 class="text-2xl font-bold text-slate-900 mt-1" id="kpiCityCount">0</h3>
+                        </div>
+                        <div class="p-2.5 bg-indigo-100 text-indigo-600 rounded-lg">
+                            <i class="fa-solid fa-city text-lg"></i>
+                        </div>
                     </div>
-                    <div class="p-2.5 bg-amber-100 text-amber-600 rounded-lg">
-                        <i class="fa-solid fa-trophy text-lg"></i>
+                </div>
+
+                <div class="bg-white p-4 rounded-xl shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <p class="text-xs font-medium text-slate-500">Kota GMV Tertinggi</p>
+                            <h3 class="text-lg font-bold text-slate-900 mt-1 truncate max-w-[160px]" id="kpiTopCity">-</h3>
+                        </div>
+                        <div class="p-2.5 bg-amber-100 text-amber-600 rounded-lg">
+                            <i class="fa-solid fa-trophy text-lg"></i>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- Dynamic Visualization Section -->
-        <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 mb-6">
-            <!-- Header section with Tab navigation -->
-            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 pb-4 border-b border-slate-100">
-                <div>
-                    <h2 class="text-lg font-bold text-slate-800" id="chartMainTitle">
-                        GMV Per Month, Breakdown by Kota
-                    </h2>
-                    <p class="text-xs text-slate-500 mt-0.5" id="chartSubTitle">
-                        Menampilkan distribusi GMV (Juta IDR) per bulan
-                    </p>
+            <!-- Chart Section -->
+            <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 mb-6">
+                <div class="pb-4 border-b border-slate-100 mb-4">
+                    <h2 class="text-lg font-bold text-slate-800" id="chartMainTitle">GMV Per Month, Breakdown by Kota</h2>
+                    <p class="text-xs text-slate-500 mt-0.5" id="chartSubTitle">Menampilkan distribusi GMV (Juta IDR) per bulan</p>
                 </div>
-                <div class="flex border-b border-slate-200 w-full md:w-auto">
-                    <button id="tabBtnVisual" onclick="switchTab('visual')" class="py-2 px-4 text-xs font-medium active-tab transition">
-                        <i class="fa-solid fa-chart-simple mr-1.5"></i> Visualisasi Chart
-                    </button>
-                    <button id="tabBtnTable" onclick="switchTab('table')" class="py-2 px-4 text-xs font-medium text-slate-500 hover:text-slate-700 transition">
-                        <i class="fa-solid fa-table mr-1.5"></i> Tabel Data Aggregat
-                    </button>
-                </div>
-            </div>
 
-            <!-- Tab Content 1: Visual Stacked Chart -->
-            <div id="tabContentVisual" class="pt-6">
-                <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
-                    <!-- Chart Canvas Box (Left / Main) -->
-                    <div class="lg:col-span-3 min-h-[380px] relative flex flex-col justify-center">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
+                    <!-- Canvas Chart (Left 8 cols) -->
+                    <div class="md:col-span-8 min-h-[380px] relative flex flex-col justify-center">
                         <canvas id="gmvStackedChart" class="w-full max-h-[420px]"></canvas>
-                        <div id="noDataMessage" class="hidden absolute inset-0 bg-white/90 flex flex-col items-center justify-center text-center p-6">
+                        <div id="noDataMessage" class="hidden absolute inset-0 bg-white/95 flex flex-col items-center justify-center text-center p-6 z-10">
                             <i class="fa-solid fa-circle-exclamation text-amber-500 text-4xl mb-2"></i>
                             <h3 class="text-slate-800 font-bold">Data Tidak Ditemukan</h3>
                             <p class="text-slate-500 text-xs mt-1">Tidak ada transaksi yang cocok untuk kombinasi Provinsi & Kuartal ini.</p>
                         </div>
                     </div>
 
-                    <!-- Right Panel: Dynamic Color Legend & Kota Breakdown -->
-                    <div class="lg:col-span-1 bg-slate-50 rounded-lg p-4 border border-slate-200 flex flex-col">
-                        <h3 class="text-xs font-bold text-slate-700 uppercase tracking-wider mb-3 flex items-center justify-between">
-                            <span>Keterangan Warna Kota</span>
-                            <i class="fa-solid fa-palette text-slate-400"></i>
-                        </h3>
-                        <p class="text-[11px] text-slate-500 mb-3">Distribusi Total GMV per Kota pada Kuartal terpilih:</p>
-                        
-                        <!-- Scrollable list of cities with colors & values -->
-                        <div id="cityLegendList" class="space-y-2 text-xs overflow-y-auto max-h-[320px] pr-1">
-                            <!-- Populated dynamically -->
+                    <!-- Legend List (Right 4 cols) - Sorted TOP TO BOTTOM -->
+                    <div class="md:col-span-4 bg-slate-50 rounded-lg p-4 border border-slate-200 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xs font-bold text-slate-700 uppercase tracking-wider mb-2 flex items-center justify-between">
+                                <span>Keterangan Warna Kota</span>
+                                <i class="fa-solid fa-palette text-slate-400"></i>
+                            </h3>
+                            <p class="text-[11px] text-slate-500 mb-3">Urutan legend diselaraskan dari <b>atas ke bawah</b> dengan tumpukan visual chart:</p>
+                        </div>
+                        <div id="cityLegendList" class="space-y-2 text-xs overflow-y-auto max-h-[340px] pr-1 flex-grow">
+                            <!-- Dynamically populated top-to-bottom -->
                         </div>
                     </div>
                 </div>
-            </div>
+            </section>
+        </div>
 
-            <!-- Tab Content 2: Aggregated Data Table -->
-            <div id="tabContentTable" class="pt-4 hidden">
-                <div class="flex justify-between items-center mb-3">
-                    <p class="text-xs text-slate-500">Matrix hasil aggregasi <code class="bg-slate-100 px-1 py-0.5 rounded text-slate-700">gmv_month_city_province_quartal</code></p>
-                    <span class="text-xs text-slate-500" id="tableRowCount">0 baris data</span>
+        <!-- TAB 2: Analisis Kuartal & Kota -->
+        <div id="tabContentAnalysis" class="hidden">
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 mb-6">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 pb-4 border-b border-slate-100">
+                    <div>
+                        <h2 class="text-lg font-bold text-slate-800">Analisis Transaksi Per Kuartal & Kota</h2>
+                        <p class="text-xs text-slate-500">Perbandingan performa penjualan Q3 vs Q4 serta statistik detail tiap kota</p>
+                    </div>
+                    <!-- Quarter Filter for Analysis Tab -->
+                    <div class="flex items-center gap-2">
+                        <span class="text-xs font-semibold text-slate-600">Filter Tampilan:</span>
+                        <select id="analysisQuarterFilter" onchange="renderAnalysisTab()" class="bg-slate-50 border border-slate-300 text-xs rounded-lg p-2 font-medium">
+                            <option value="ALL">Semua Kuartal (Q3 & Q4)</option>
+                            <option value="Q3">Q3 Saja (Bln 7-9)</option>
+                            <option value="Q4">Q4 Saja (Bln 10-12)</option>
+                        </select>
+                    </div>
                 </div>
+
+                <!-- Q3 vs Q4 Horizontal Bar Chart Comparison -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 my-6">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <h3 class="text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Perbandingan GMV Kuartal 3 vs Kuartal 4 (Seluruh Kota)</h3>
+                        <div class="h-[260px] relative">
+                            <canvas id="q3q4CompareChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Total Items per City by Quarter Bar Chart (Descending) -->
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <h3 class="text-xs font-bold text-slate-700 uppercase tracking-wider mb-2" id="cityItemsChartTitle">Total Item Terjual per Kota (Urutan Menurun)</h3>
+                        <div class="h-[260px] relative">
+                            <canvas id="cityItemsQuarterChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Detailed City Summary Table -->
                 <div class="overflow-x-auto rounded-lg border border-slate-200">
                     <table class="w-full text-left text-xs">
-                        <thead class="bg-slate-100 text-slate-700 font-semibold uppercase">
+                        <thead class="bg-slate-900 text-white font-semibold uppercase">
                             <tr>
-                                <th class="p-3 border-b">Order Bulan</th>
-                                <th class="p-3 border-b">Kota</th>
-                                <th class="p-3 border-b">Provinsi</th>
-                                <th class="p-3 border-b text-right">Total GMV (Milik IDR)</th>
-                                <th class="p-3 border-b text-right">Total GMV (Juta IDR)</th>
+                                <th class="p-3">Kuartal</th>
+                                <th class="p-3">Kota</th>
+                                <th class="p-3 text-center">Jumlah Transaksi</th>
+                                <th class="p-3 text-right">Total Item (jumlah)</th>
+                                <th class="p-3 text-right">Total GMV (Rp)</th>
+                                <th class="p-3 text-right">GMV (Juta Rp)</th>
                             </tr>
                         </thead>
-                        <tbody id="aggregatedTableBody" class="divide-y divide-slate-200 bg-white">
-                            <!-- Populated dynamically -->
+                        <tbody id="analysisTableBody" class="divide-y divide-slate-200 bg-white">
+                            <!-- Dynamic Content -->
                         </tbody>
                     </table>
                 </div>
             </div>
-        </section>
+        </div>
+
+        <!-- TAB 3: Inspektor Data Raw -->
+        <div id="tabContentTable" class="hidden">
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 p-5 mb-6">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 pb-4 border-b border-slate-100 mb-4">
+                    <div>
+                        <h2 class="text-lg font-bold text-slate-800">Raw Dataset & Inspektor Data</h2>
+                        <p class="text-xs text-slate-500">Mencakup seluruh baris data transaksi yang diproses</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <input type="text" id="tableSearchInput" onkeyup="filterRawTable()" placeholder="Cari kota, merk, provinsi..." class="bg-slate-50 border border-slate-300 text-xs rounded-lg px-3 py-2 w-60">
+                        <button onclick="downloadCSV()" class="px-3 py-2 bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-medium rounded-lg transition flex items-center gap-1.5">
+                            <i class="fa-solid fa-download"></i> Unduh Data
+                        </button>
+                    </div>
+                </div>
+
+                <div class="overflow-x-auto max-h-[480px] rounded-lg border border-slate-200">
+                    <table class="w-full text-left text-xs">
+                        <thead class="bg-slate-900 text-white font-semibold uppercase sticky top-0">
+                            <tr>
+                                <th class="p-3">order_tgl</th>
+                                <th class="p-3">order_bulan</th>
+                                <th class="p-3">provinsi</th>
+                                <th class="p-3">kota</th>
+                                <th class="p-3">merk</th>
+                                <th class="p-3 text-right">jumlah</th>
+                                <th class="p-3 text-right">harga_item</th>
+                                <th class="p-3 text-right">gmv</th>
+                            </tr>
+                        </thead>
+                        <tbody id="rawTableBody" class="divide-y divide-slate-200 bg-white">
+                            <!-- Dynamic Content -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-white border-t border-slate-200 py-4 mt-auto">
-        <div class="max-w-7xl mx-auto px-4 text-center text-xs text-slate-500">
-            Instruktur Data Analis Interactive Dashboard &copy; 2026 | Dibuat sesuai spesifikasi <code class="text-slate-700">Gems_Data_Analis.txt</code>
+    <!-- Custom Notification Modal (No alert/confirm used) -->
+    <div id="customModal" class="hidden fixed inset-0 bg-slate-900/50 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl shadow-xl max-w-sm w-full p-5 border border-slate-200">
+            <div class="flex items-center gap-3 text-amber-600 mb-2">
+                <i class="fa-solid fa-triangle-exclamation text-xl"></i>
+                <h3 class="font-bold text-slate-900 text-sm" id="modalTitle">Peringatan</h3>
+            </div>
+            <p class="text-xs text-slate-600 mb-4" id="modalBody">Pesan notifikasi.</p>
+            <div class="flex justify-end">
+                <button onclick="closeCustomModal()" class="px-4 py-1.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-medium rounded-lg transition">Tutup</button>
+            </div>
         </div>
-    </footer>
+    </div>
 
-    <!-- JavaScript Application Logic -->
     <script>
-        // Global Application State
+        // Global State Variables
         let rawDataset = [];
         let gmvStackedChartInstance = null;
+        let q3q4ChartInstance = null;
+        let cityItemsChartInstance = null;
+
         const colorPalette = [
             '#2563eb', '#3b82f6', '#60a5fa', '#93c5fd', '#1d4ed8',
             '#0284c7', '#38bdf8', '#0ea5e9', '#06b6d4', '#22d3ee',
@@ -257,92 +335,105 @@
             '#d97706', '#f59e0b', '#fbbf24', '#fcd34d', '#b45309'
         ];
 
-        // Attach Event Listeners to UI Controls
+        // Comprehensive Sample Dataset representing all 17 cities (including all 5 cities of DKI Jakarta) across Q3 & Q4
+        const embeddedSampleCSV = `order_tgl,provinsi,kota,merk,jumlah,harga_item
+2019-07-02,DKI Jakarta,Jakarta Pusat,Brand A,10,1500000
+2019-07-05,DKI Jakarta,Jakarta Selatan,Brand B,5,2400000
+2019-07-12,DKI Jakarta,Jakarta Utara,Brand C,8,1850000
+2019-07-18,DKI Jakarta,Jakarta Barat,Brand A,12,2100000
+2019-07-24,DKI Jakarta,Jakarta Timur,Brand B,9,2650000
+2019-08-01,DKI Jakarta,Jakarta Pusat,Brand A,42,1450000
+2019-08-05,DKI Jakarta,Jakarta Selatan,Brand C,35,1350000
+2019-08-09,DKI Jakarta,Jakarta Utara,Brand B,24,1150000
+2019-08-14,DKI Jakarta,Jakarta Barat,Brand A,19,1120000
+2019-08-19,DKI Jakarta,Jakarta Timur,Brand C,14,1050000
+2019-08-12,Jawa Barat,Bandung,Brand A,45,1715000
+2019-08-15,Jawa Barat,Bogor,Brand B,50,2368840
+2019-08-20,DI Yogyakarta,Yogyakarta,Brand C,60,1934917
+2019-08-22,Banten,Tangerang,Brand A,48,1849896
+2019-08-25,Bali,Denpasar,Brand B,22,1808955
+2019-09-02,DKI Jakarta,Jakarta Pusat,Brand B,55,1080000
+2019-09-06,DKI Jakarta,Jakarta Selatan,Brand A,48,920000
+2019-09-11,DKI Jakarta,Jakarta Utara,Brand C,32,740000
+2019-09-15,DKI Jakarta,Jakarta Barat,Brand B,27,810000
+2019-09-21,DKI Jakarta,Jakarta Timur,Brand A,16,780000
+2019-09-10,Jawa Timur,Malang,Brand A,52,1390404
+2019-09-18,Jawa Barat,Depok,Brand B,38,1799526
+2019-09-24,Jawa Barat,Bekasi,Brand C,34,1252500
+2019-09-27,Jawa Tengah,Purwokerto,Brand A,36,1080667
+2019-09-29,Jawa Tengah,Surakarta,Brand B,14,2424857
+2019-10-01,DKI Jakarta,Jakarta Pusat,Brand C,48,1023604
+2019-10-04,DKI Jakarta,Jakarta Selatan,Brand A,44,751000
+2019-10-07,DKI Jakarta,Jakarta Utara,Brand B,29,422900
+2019-10-11,DKI Jakarta,Jakarta Barat,Brand C,24,580792
+2019-10-16,DKI Jakarta,Jakarta Timur,Brand B,15,631400
+2019-10-08,Jawa Barat,Bogor,Brand C,75,1420000
+2019-10-15,Jawa Timur,Malang,Brand B,80,1550000
+2019-10-22,DI Yogyakarta,Yogyakarta,Brand A,68,1120000
+2019-10-25,Jawa Timur,Surabaya,Brand C,12,1045000
+2019-10-28,Jawa Tengah,Semarang,Brand A,6,385667
+2019-11-02,DKI Jakarta,Jakarta Pusat,Brand C,64,1180000
+2019-11-06,DKI Jakarta,Jakarta Selatan,Brand B,72,1150000
+2019-11-10,DKI Jakarta,Jakarta Utara,Brand A,45,860000
+2019-11-14,DKI Jakarta,Jakarta Barat,Brand C,52,980000
+2019-11-19,DKI Jakarta,Jakarta Timur,Brand A,58,1590000
+2019-11-12,Jawa Barat,Bogor,Brand A,95,1120000
+2019-11-20,Jawa Timur,Malang,Brand C,105,1180000
+2019-11-24,Jawa Barat,Bandung,Brand B,74,1020000
+2019-11-27,Banten,Tangerang,Brand C,56,1140000
+2019-12-03,DKI Jakarta,Jakarta Pusat,Brand A,58,1288138
+2019-12-07,DKI Jakarta,Jakarta Selatan,Brand C,76,1251171
+2019-12-11,DKI Jakarta,Jakarta Utara,Brand B,54,945630
+2019-12-15,DKI Jakarta,Jakarta Barat,Brand A,61,981426
+2019-12-20,DKI Jakarta,Jakarta Timur,Brand C,68,1506191
+2019-12-15,Jawa Barat,Bandung,Brand A,62,802823
+2019-12-18,Jawa Barat,Bogor,Brand B,88,858080
+2019-12-21,Jawa Timur,Malang,Brand A,92,505380
+2019-12-23,DI Yogyakarta,Yogyakarta,Brand C,85,1289459
+2019-12-24,Banten,Tangerang,Brand A,48,1088750
+2019-12-26,Jawa Tengah,Surakarta,Brand B,49,1499959
+2019-12-27,Jawa Barat,Bekasi,Brand C,36,1279139
+2019-12-28,Jawa Barat,Depok,Brand A,28,1585321
+2019-12-29,Jawa Tengah,Purwokerto,Brand B,35,1162914
+2019-12-30,Bali,Denpasar,Brand C,13,1773231
+2019-12-30,Jawa Timur,Surabaya,Brand A,29,610517
+2019-12-31,Jawa Tengah,Semarang,Brand B,18,483000`;
+
+        // Initialize Event Listeners
         function setupEventListeners() {
-            // 1. Change event listener for Provinsi Select Dropdown
-            const selectProvinsi = document.getElementById('selectProvinsi');
-            selectProvinsi.addEventListener('change', function() {
-                console.log('Provinsi changed to:', this.value);
-                renderDashboard(); // Trigger chart update & data recalculation
-            });
-
-            // 2. Change event listener for Kuartal Radio buttons (Q3 / Q4)
-            const radioKuartals = document.querySelectorAll('input[name="radioKuartal"]');
-            radioKuartals.forEach(radio => {
-                radio.addEventListener('change', function() {
-                    console.log('Kuartal changed to:', this.value);
-                    renderDashboard(); // Trigger chart update & data recalculation
-                });
+            document.getElementById('selectProvinsi').addEventListener('change', renderDashboard);
+            document.querySelectorAll('input[name="radioKuartal"]').forEach(radio => {
+                radio.addEventListener('change', renderDashboard);
             });
         }
 
-        // Sample Data Generator (Indonesian Retail Dataset)
-        function generateSampleData() {
-            const provincesWithCities = {
-                'DKI Jakarta': ['Jakarta Selatan', 'Jakarta Pusat', 'Jakarta Barat', 'Jakarta Timur', 'Jakarta Utara'],
-                'Jawa Barat': ['Bandung', 'Bekasi', 'Depok', 'Bogor', 'Cimahi'],
-                'Jawa Timur': ['Surabaya', 'Malang', 'Kediri', 'Sidoarjo', 'Batu'],
-                'Jawa Tengah': ['Semarang', 'Solo', 'Magelang', 'Tegal', 'Salatiga'],
-                'BALI': ['Denpasar', 'Badung', 'Gianyar', 'Tabanan']
-            };
-
-            const brands = ['Samsung', 'Apple', 'Xiaomi', 'Asus', 'Lenovo', 'LG', 'Sony'];
-            const data = [];
-
-            const dates = [
-                { date: '2024-08-15' },
-                { date: '2024-08-28' },
-                { date: '2024-09-10' },
-                { date: '2024-09-22' },
-                { date: '2024-10-05' },
-                { date: '2024-10-20' },
-                { date: '2024-11-12' },
-                { date: '2024-11-25' },
-                { date: '2024-12-08' },
-                { date: '2024-12-24' }
-            ];
-
-            let rowId = 1;
-            Object.keys(provincesWithCities).forEach(prov => {
-                const cities = provincesWithCities[prov];
-                cities.forEach(city => {
-                    dates.forEach(dObj => {
-                        const count = Math.floor(Math.random() * 2) + 1;
-                        for (let i = 0; i < count; i++) {
-                            const brand = brands[Math.floor(Math.random() * brands.length)];
-                            const items = Math.floor(Math.random() * 45) + 5;
-                            const basePrice = (Math.floor(Math.random() * 25) + 5) * 100000;
-                            
-                            data.push({
-                                order_tgl: dObj.date,
-                                provinsi: prov,
-                                kota: city,
-                                merk: brand,
-                                jumlah: items,
-                                harga_item: basePrice
-                            });
-                        }
-                    });
-                });
-            });
-
-            return data;
+        // Clean integer parser strictly for 'jumlah'
+        function parseCleanInteger(val) {
+            if (typeof val === 'number') return Math.floor(val) || 0;
+            if (!val) return 0;
+            const cleanStr = String(val).replace(/[^0-9]/g, '');
+            return parseInt(cleanStr, 10) || 0;
         }
 
-        // Helper to parse dates into YYYY-MM
+        // Clean float parser for 'harga_item'
+        function cleanNumber(val) {
+            if (typeof val === 'number') return val;
+            if (!val) return 0;
+            const str = String(val).replace(/[^0-9.-]/g, '');
+            return parseFloat(str) || 0;
+        }
+
+        // Extract order_bulan (YYYY-MM)
         function extractOrderBulan(dateStr) {
             if (!dateStr) return '';
             const str = String(dateStr).trim();
-            // YYYY-MM-DD or YYYY/MM/DD
             if (/^\d{4}[-/]\d{2}[-/]\d{2}/.test(str)) {
                 return str.substring(0, 7).replace('/', '-');
             }
-            // DD-MM-YYYY or DD/MM/YYYY
             if (/^\d{2}[-/]\d{2}[-/]\d{4}/.test(str)) {
                 const parts = str.split(/[-/]/);
                 return `${parts[2]}-${parts[1].padStart(2, '0')}`;
             }
-            // Fallback JS Date object parse
             const d = new Date(str);
             if (!isNaN(d.getTime())) {
                 const yyyy = d.getFullYear();
@@ -352,7 +443,6 @@
             return '';
         }
 
-        // Helper to find column name regardless of casing/spaces
         function getColumnValue(row, targetNames) {
             const keys = Object.keys(row);
             for (let name of targetNames) {
@@ -364,23 +454,7 @@
             return '';
         }
 
-        // Strictly parse clean integer for jumlah
-        function parseCleanInteger(val) {
-            if (typeof val === 'number') return Math.floor(val) || 0;
-            if (!val) return 0;
-            const cleanStr = String(val).replace(/[^0-9]/g, '');
-            return parseInt(cleanStr, 10) || 0;
-        }
-
-        // Clean numeric float values (for harga_item)
-        function cleanNumber(val) {
-            if (typeof val === 'number') return val;
-            if (!val) return 0;
-            const str = String(val).replace(/[^0-9.-]/g, '');
-            return parseFloat(str) || 0;
-        }
-
-        // Initialize Data Engine - Strictly using 'jumlah' and 'harga_item'
+        // Process Raw CSV Rows into Clean Structure
         function processRawData(dataRows) {
             return dataRows.map(row => {
                 const dateVal = getColumnValue(row, ['order_tgl', 'ordertgl', 'order_date', 'tanggal']);
@@ -389,37 +463,50 @@
                 const merkVal = getColumnValue(row, ['merk', 'brand']);
                 
                 // Strictly fetch 'jumlah' and 'harga_item'
-                const itemVal = getColumnValue(row, ['jumlah', 'qty', 'quantity']);
-                const hargaVal = getColumnValue(row, ['harga_item', 'hargaitem', 'harga', 'price']);
-
-                const itemQty = parseCleanInteger(itemVal);
-                const price = cleanNumber(hargaVal);
+                const jumlahVal = parseCleanInteger(getColumnValue(row, ['jumlah', 'qty', 'quantity']));
+                const hargaVal = cleanNumber(getColumnValue(row, ['harga_item', 'harga', 'price']));
                 const orderBulan = extractOrderBulan(dateVal);
 
                 return {
                     order_tgl: String(dateVal).trim(),
-                    provinsi: String(provVal).trim(),
-                    kota: String(kotaVal).trim(),
-                    merk: String(merkVal).trim(),
-                    jumlah: itemQty,
-                    harga_item: price,
-                    gmv: itemQty * price, // Formula: gmv = jumlah * harga_item
-                    order_bulan: orderBulan
+                    order_bulan: orderBulan,
+                    provinsi: String(provVal).trim() || 'Unknown',
+                    kota: String(kotaVal).trim() || 'Unknown',
+                    merk: String(merkVal).trim() || '-',
+                    jumlah: jumlahVal,
+                    harga_item: hargaVal,
+                    gmv: jumlahVal * hargaVal
                 };
-            }).filter(row => row.provinsi && row.kota && row.order_bulan);
+            }).filter(item => item.order_bulan !== '' && item.provinsi !== 'Unknown');
         }
 
-        // Load Initial Sample Data
         function loadSampleData() {
-            const raw = generateSampleData();
-            rawDataset = processRawData(raw);
-            populateProvinsiDropdown();
-            renderDashboard();
-            
-            showToast('Data sampel berhasil dimuat!');
+            Papa.parse(embeddedSampleCSV, {
+                header: true,
+                skipEmptyLines: true,
+                complete: function(results) {
+                    if (results.data && results.data.length > 0) {
+                        rawDataset = processRawData(results.data);
+                        populateProvinsiDropdown();
+                        renderDashboard();
+                        renderAnalysisTab();
+                        renderRawTable();
+                        showToast(`Data contoh berhasil dimuat (${rawDataset.length} baris).`);
+                    }
+                }
+            });
         }
 
-        // CSV File Handler
+        function showCustomModal(title, message) {
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalBody').textContent = message;
+            document.getElementById('customModal').classList.remove('hidden');
+        }
+
+        function closeCustomModal() {
+            document.getElementById('customModal').classList.add('hidden');
+        }
+
         function handleFileUpload(event) {
             const file = event.target.files[0];
             if (!file) return;
@@ -432,18 +519,19 @@
                         rawDataset = processRawData(results.data);
                         populateProvinsiDropdown();
                         renderDashboard();
+                        renderAnalysisTab();
+                        renderRawTable();
                         showToast(`File ${file.name} berhasil diproses (${rawDataset.length} baris).`);
                     } else {
-                        alert("File CSV kosong atau tidak memiliki format yang sesuai.");
+                        showCustomModal("Format Tidak Valid", "File CSV kosong atau tidak memiliki format yang valid.");
                     }
                 },
                 error: function(err) {
-                    alert("Gagal membaca file CSV: " + err.message);
+                    showCustomModal("Gagal Membaca File", "Gagal membaca file CSV: " + err.message);
                 }
             });
         }
 
-        // Populate Dynamic Dropdown for Provinsi
         function populateProvinsiDropdown() {
             const select = document.getElementById('selectProvinsi');
             const currentVal = select.value;
@@ -460,18 +548,15 @@
 
             if (provinces.includes(currentVal)) {
                 select.value = currentVal;
+            } else if (provinces.includes('DKI Jakarta')) {
+                select.value = 'DKI Jakarta';
             } else if (provinces.length > 0) {
                 select.value = provinces[0];
             }
         }
 
-        // Get Current Quarter Definition
-        function getQuarterConfig(qName) {
-            if (qName === 'Q3') {
-                return { name: 'Q3', months: ['08', '09', '10'], label: 'Bulan 8, 9, 10' };
-            } else {
-                return { name: 'Q4', months: ['10', '11', '12'], label: 'Bulan 10, 11, 12' };
-            }
+        function getQuarterMonths(qName) {
+            return qName === 'Q3' ? ['07', '08', '09'] : ['10', '11', '12'];
         }
 
         // Core Dashboard Render Logic
@@ -481,31 +566,37 @@
             if (!selectedProv || !selectedRadio) return;
 
             const selectedQuarterKey = selectedRadio.value;
-            const quarterConfig = getQuarterConfig(selectedQuarterKey);
+            const quarterMonths = getQuarterMonths(selectedQuarterKey);
 
-            // Filter dataset for selected province and quarter
+            // Dynamically extract ALL cities belonging to the selected province across the entire dataset
+            const allProvinceCities = Array.from(new Set(
+                rawDataset.filter(item => item.provinsi === selectedProv).map(item => item.kota)
+            ));
+
+            // Filter data for selected province & quarter
             const filteredData = rawDataset.filter(item => {
                 if (item.provinsi !== selectedProv) return false;
                 const monthStr = item.order_bulan.substring(5, 7);
-                return quarterConfig.months.includes(monthStr);
+                return quarterMonths.includes(monthStr);
             });
 
             const years = Array.from(new Set(filteredData.map(d => d.order_bulan.substring(0, 4))));
-            const displayYear = years.length > 0 ? years.join('/') : new Date().getFullYear();
+            const displayYear = years.length > 0 ? years.join('/') : '2019';
 
-            // Update UI Labels & Titles
-            document.getElementById('activeFilterLabel').textContent = `${selectedProv} — ${quarterConfig.name} (${displayYear})`;
+            // Update Labels
+            document.getElementById('activeFilterLabel').textContent = `${selectedProv} — ${selectedQuarterKey} (${displayYear})`;
             document.getElementById('chartMainTitle').textContent = `GMV Per Month, Breakdown by Kota`;
-            document.getElementById('chartSubTitle').textContent = `Provinsi: ${selectedProv} | Kuartal: ${quarterConfig.name} (${quarterConfig.label}) | Tahun: ${displayYear}`;
+            document.getElementById('chartSubTitle').textContent = `Provinsi: ${selectedProv} | Kuartal: ${selectedQuarterKey} | Tahun: ${displayYear}`;
 
-            // Aggregate gmv_month_city_province_quartal
-            const monthlyCityGmvMap = {}; 
-            const cityTotalsMap = {};     
+            // Aggregation gmv_month_city_province_quartal
+            const monthlyCityGmvMap = {};
+            const cityTotalsMap = {};
+            allProvinceCities.forEach(c => { cityTotalsMap[c] = 0; });
+
             const monthSet = new Set();
-            const citySet = new Set();
 
             let grandTotalGmv = 0;
-            let grandTotalItems = filteredData.reduce((sum, r) => sum + (Number.isFinite(r.jumlah) ? r.jumlah : 0), 0);
+            let grandTotalItems = 0;
 
             filteredData.forEach(item => {
                 const m = item.order_bulan;
@@ -513,7 +604,6 @@
                 const gmvVal = item.gmv;
 
                 monthSet.add(m);
-                citySet.add(k);
 
                 if (!monthlyCityGmvMap[m]) monthlyCityGmvMap[m] = {};
                 if (!monthlyCityGmvMap[m][k]) monthlyCityGmvMap[m][k] = 0;
@@ -523,18 +613,18 @@
                 cityTotalsMap[k] += gmvVal;
 
                 grandTotalGmv += gmvVal;
+                grandTotalItems += (Number.isFinite(item.jumlah) ? item.jumlah : 0);
             });
 
             const sortedMonths = Array.from(monthSet).sort();
-            const sortedCities = Array.from(citySet).sort((a, b) => cityTotalsMap[b] - cityTotalsMap[a]);
+            const sortedCities = allProvinceCities.sort((a, b) => cityTotalsMap[b] - cityTotalsMap[a]);
 
-            // Update KPI Displays
+            // Update KPI Cards
             document.getElementById('kpiTotalGmv').textContent = `Rp ${(grandTotalGmv / 1e9).toFixed(2)} Miliar`;
             document.getElementById('kpiTotalItems').textContent = grandTotalItems.toLocaleString('id-ID');
             document.getElementById('kpiCityCount').textContent = sortedCities.length;
-            document.getElementById('kpiTopCity').textContent = sortedCities.length > 0 ? sortedCities[0] : '-';
+            document.getElementById('kpiTopCity').textContent = (sortedCities.length > 0 && cityTotalsMap[sortedCities[0]] > 0) ? sortedCities[0] : '-';
 
-            // Check if data exists
             const noDataEl = document.getElementById('noDataMessage');
             if (filteredData.length === 0) {
                 noDataEl.classList.remove('hidden');
@@ -542,29 +632,24 @@
                 noDataEl.classList.add('hidden');
             }
 
-            // Trigger Stacked Bar Chart Redraw & Legend Update
             renderStackedChart(sortedMonths, sortedCities, monthlyCityGmvMap);
             renderCityLegend(sortedCities, cityTotalsMap, grandTotalGmv);
-            renderAggregatedTable(sortedMonths, sortedCities, monthlyCityGmvMap, selectedProv);
         }
 
-        // Render Stacked Bar Chart (Chart.js)
+        // Render Stacked Bar Chart with Legend & Tooltip Top-To-Bottom Sync
         function renderStackedChart(months, cities, aggregatedData) {
             const ctx = document.getElementById('gmvStackedChart').getContext('2d');
 
-            // CRITICAL REQUIREMENT: Clear / Destroy previous chart instance before redrawing
             if (gmvStackedChartInstance) {
                 gmvStackedChartInstance.destroy();
                 gmvStackedChartInstance = null;
             }
 
-            // Build dataset array per city
             const datasets = cities.map((cityName, index) => {
                 const color = colorPalette[index % colorPalette.length];
-                
                 const dataValues = months.map(m => {
                     const rawSum = (aggregatedData[m] && aggregatedData[m][cityName]) ? aggregatedData[m][cityName] : 0;
-                    return parseFloat((rawSum / 1000000).toFixed(2)); // Value in Juta IDR
+                    return parseFloat((rawSum / 1000000).toFixed(2));
                 });
 
                 return {
@@ -573,11 +658,12 @@
                     backgroundColor: color,
                     borderColor: 'white',
                     borderWidth: 1,
-                    borderRadius: 4
+                    borderRadius: 4,
+                    barPercentage: 0.65,
+                    categoryPercentage: 0.75
                 };
             });
 
-            // Re-instantiate new Chart instance
             gmvStackedChartInstance = new Chart(ctx, {
                 type: 'bar',
                 data: {
@@ -592,9 +678,9 @@
                         tooltip: {
                             mode: 'index',
                             intersect: false,
-                            reverse: true,
+                            reverse: true, // Tooltip reverses dataset order (top-to-bottom)
                             itemSort: function(a, b) {
-                                return b.datasetIndex - a.datasetIndex;
+                                return b.datasetIndex - a.datasetIndex; // Ensures top visual segment is top of tooltip
                             },
                             callbacks: {
                                 label: function(context) {
@@ -612,24 +698,14 @@
                         x: {
                             stacked: true,
                             grid: { display: false },
-                            title: {
-                                display: true,
-                                text: 'Order Bulan (Kuartal)',
-                                font: { weight: 'bold', size: 12 }
-                            }
+                            title: { display: true, text: 'Order Bulan (Kuartal)', font: { weight: 'bold', size: 12 } }
                         },
                         y: {
                             stacked: true,
                             beginAtZero: true,
-                            title: {
-                                display: true,
-                                text: 'Total GMV (Juta IDR)',
-                                font: { weight: 'bold', size: 12 }
-                            },
+                            title: { display: true, text: 'Total GMV (Juta IDR)', font: { weight: 'bold', size: 12 } },
                             ticks: {
-                                callback: function(value) {
-                                    return 'Rp ' + value.toLocaleString('id-ID') + ' Jt';
-                                }
+                                callback: function(value) { return 'Rp ' + value.toLocaleString('id-ID') + ' Jt'; }
                             }
                         }
                     }
@@ -637,7 +713,7 @@
             });
         }
 
-        // Render Right Side Color Legend & GMV Totals
+        // Render City Legend matching chart visual stacking TOP TO BOTTOM
         function renderCityLegend(cities, cityTotalsMap, grandTotalGmv) {
             const legendContainer = document.getElementById('cityLegendList');
             legendContainer.innerHTML = '';
@@ -647,18 +723,22 @@
                 return;
             }
 
-            cities.forEach((city, index) => {
-                const color = colorPalette[index % colorPalette.length];
+            // Reverse cities array so top visual segment is rendered at the top of the legend list
+            const reversedCities = [...cities].reverse();
+
+            reversedCities.forEach((city) => {
+                const originalIndex = cities.indexOf(city);
+                const color = colorPalette[originalIndex % colorPalette.length];
                 const totalGmv = cityTotalsMap[city] || 0;
                 const totalJuta = (totalGmv / 1000000).toFixed(1);
                 const percentage = grandTotalGmv > 0 ? ((totalGmv / grandTotalGmv) * 100).toFixed(1) : 0;
 
                 const itemEl = document.createElement('div');
-                itemEl.className = 'bg-white p-2 rounded border border-slate-200 flex flex-col gap-1 shadow-2xs';
+                itemEl.className = 'bg-white p-2.5 rounded border border-slate-200 flex flex-col gap-1 shadow-2xs';
                 itemEl.innerHTML = `
                     <div class="flex items-center justify-between">
                         <div class="flex items-center gap-2 truncate">
-                            <span class="w-3 h-3 rounded-xs shrink-0" style="background-color: ${color}"></span>
+                            <span class="w-3.5 h-3.5 rounded-xs shrink-0" style="background-color: ${color}"></span>
                             <span class="font-medium text-slate-800 truncate">${city}</span>
                         </div>
                         <span class="font-bold text-slate-900">Rp ${totalJuta} Jt</span>
@@ -672,78 +752,276 @@
             });
         }
 
-        // Render Tab Data Table
-        function renderAggregatedTable(months, cities, aggregatedData, prov) {
-            const tbody = document.getElementById('aggregatedTableBody');
+        // Render Analysis Tab (Quarter comparison & table)
+        function renderAnalysisTab() {
+            const filterVal = document.getElementById('analysisQuarterFilter').value;
+            const tbody = document.getElementById('analysisTableBody');
             tbody.innerHTML = '';
 
-            let rowCount = 0;
-            months.forEach(month => {
-                cities.forEach(city => {
-                    const gmvRaw = (aggregatedData[month] && aggregatedData[month][city]) ? aggregatedData[month][city] : 0;
-                    if (gmvRaw > 0) {
-                        rowCount++;
-                        const tr = document.createElement('tr');
-                        tr.className = 'hover:bg-slate-50 transition';
-                        tr.innerHTML = `
-                            <td class="p-3 font-mono text-slate-700">${month}</td>
-                            <td class="p-3 font-medium text-slate-800">${city}</td>
-                            <td class="p-3 text-slate-600">${prov}</td>
-                            <td class="p-3 text-right font-mono">Rp ${gmvRaw.toLocaleString('id-ID')}</td>
-                            <td class="p-3 text-right font-mono font-bold text-blue-600">Rp ${(gmvRaw / 1000000).toFixed(2)} Jt</td>
-                        `;
-                        tbody.appendChild(tr);
+            // Grouping logic per quarter & city: Q3 = months 7, 8, 9; Q4 = months 10, 11, 12
+            const qMap = { Q3: {}, Q4: {} };
+
+            rawDataset.forEach(row => {
+                const monthStr = row.order_bulan.substring(5, 7);
+                let qKey = null;
+                if (['07', '08', '09'].includes(monthStr)) qKey = 'Q3';
+                else if (['10', '11', '12'].includes(monthStr)) qKey = 'Q4';
+
+                if (qKey) {
+                    const city = row.kota;
+                    if (!qMap[qKey][city]) {
+                        qMap[qKey][city] = { count: 0, items: 0, gmvs: [] };
                     }
-                });
+                    qMap[qKey][city].count += 1;
+                    qMap[qKey][city].items += row.jumlah;
+                    qMap[qKey][city].gmvs.push(row.gmv);
+                }
             });
 
-            document.getElementById('tableRowCount').textContent = `${rowCount} baris aggregasi`;
+            // Calculate totals for comparison chart
+            let q3TotalGmv = 0, q4TotalGmv = 0;
+            Object.values(qMap.Q3).forEach(c => q3TotalGmv += c.gmvs.reduce((a, b) => a + b, 0));
+            Object.values(qMap.Q4).forEach(c => q4TotalGmv += c.gmvs.reduce((a, b) => a + b, 0));
+
+            renderQ3Q4Chart(q3TotalGmv, q4TotalGmv);
+            renderCityItemsChart(qMap, filterVal);
+
+            const quartersToDisplay = filterVal === 'ALL' ? ['Q3', 'Q4'] : [filterVal];
+
+            quartersToDisplay.forEach(qKey => {
+                const citiesData = qMap[qKey];
+                const sortedCities = Object.keys(citiesData).sort((a, b) => {
+                    const sumA = citiesData[a].gmvs.reduce((x, y) => x + y, 0);
+                    const sumB = citiesData[b].gmvs.reduce((x, y) => x + y, 0);
+                    return sumB - sumA;
+                });
+
+                sortedCities.forEach(city => {
+                    const d = citiesData[city];
+                    const totalGmv = d.gmvs.reduce((a, b) => a + b, 0);
+
+                    const tr = document.createElement('tr');
+                    tr.className = 'hover:bg-slate-50 transition';
+                    tr.innerHTML = `
+                        <td class="p-3 font-semibold text-blue-700">${qKey}</td>
+                        <td class="p-3 font-medium text-slate-800">${city}</td>
+                        <td class="p-3 text-center">${d.count}</td>
+                        <td class="p-3 text-right font-mono">${d.items.toLocaleString('id-ID')}</td>
+                        <td class="p-3 text-right font-mono">Rp ${totalGmv.toLocaleString('id-ID')}</td>
+                        <td class="p-3 text-right font-mono font-bold text-blue-600">Rp ${(totalGmv / 1e6).toFixed(2)} Jt</td>
+                    `;
+                    tbody.appendChild(tr);
+                });
+            });
         }
 
-        // UI Tab Switcher
+        // Render Bar Chart for All Cities over Total Item by Quarter in Descending Order
+        function renderCityItemsChart(qMap, filterVal) {
+            const ctx = document.getElementById('cityItemsQuarterChart').getContext('2d');
+            if (cityItemsChartInstance) {
+                cityItemsChartInstance.destroy();
+            }
+
+            const titleEl = document.getElementById('cityItemsChartTitle');
+            const allCities = Array.from(new Set([
+                ...Object.keys(qMap.Q3),
+                ...Object.keys(qMap.Q4)
+            ]));
+
+            // Sort cities in descending order of Total Item based on the selected quarter filter
+            const sortedCities = allCities.sort((a, b) => {
+                const itemsQ3A = qMap.Q3[a] ? qMap.Q3[a].items : 0;
+                const itemsQ4A = qMap.Q4[a] ? qMap.Q4[a].items : 0;
+                const itemsQ3B = qMap.Q3[b] ? qMap.Q3[b].items : 0;
+                const itemsQ4B = qMap.Q4[b] ? qMap.Q4[b].items : 0;
+
+                if (filterVal === 'Q3') return itemsQ3B - itemsQ3A;
+                if (filterVal === 'Q4') return itemsQ4B - itemsQ4A;
+                return (itemsQ3B + itemsQ4B) - (itemsQ3A + itemsQ4A);
+            });
+
+            const datasets = [];
+            if (filterVal === 'ALL' || filterVal === 'Q3') {
+                datasets.push({
+                    label: 'Q3 (Bln 7-9)',
+                    data: sortedCities.map(c => (qMap.Q3[c] ? qMap.Q3[c].items : 0)),
+                    backgroundColor: '#3b82f6',
+                    borderRadius: 4
+                });
+            }
+            if (filterVal === 'ALL' || filterVal === 'Q4') {
+                datasets.push({
+                    label: 'Q4 (Bln 10-12)',
+                    data: sortedCities.map(c => (qMap.Q4[c] ? qMap.Q4[c].items : 0)),
+                    backgroundColor: '#10b981',
+                    borderRadius: 4
+                });
+            }
+
+            titleEl.textContent = `Total Item Terjual per Kota — ${filterVal === 'ALL' ? 'Q3 & Q4' : filterVal} (Urutan Menurun)`;
+
+            cityItemsChartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: sortedCities,
+                    datasets: datasets
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: {
+                            display: true,
+                            position: 'top',
+                            labels: { boxWidth: 12, font: { size: 11 } }
+                        },
+                        tooltip: {
+                            mode: 'index',
+                            intersect: false,
+                            callbacks: {
+                                label: function(context) {
+                                    return ` ${context.dataset.label}: ${context.parsed.y.toLocaleString('id-ID')} item`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            grid: { display: false },
+                            ticks: { font: { size: 10 }, maxRotation: 45, minRotation: 45 }
+                        },
+                        y: {
+                            beginAtZero: true,
+                            title: { display: true, text: 'Total Item (jumlah)', font: { size: 11, weight: 'bold' } }
+                        }
+                    }
+                }
+            });
+        }
+
+        // Horizontal Q3 vs Q4 Chart
+        function renderQ3Q4Chart(q3Gmv, q4Gmv) {
+            const ctx = document.getElementById('q3q4CompareChart').getContext('2d');
+            if (q3q4ChartInstance) {
+                q3q4ChartInstance.destroy();
+            }
+
+            q3q4ChartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: ['Kuartal 3 (Q3)', 'Kuartal 4 (Q4)'],
+                    datasets: [{
+                        label: 'Total GMV (Juta IDR)',
+                        data: [(q3Gmv / 1e6).toFixed(2), (q4Gmv / 1e6).toFixed(2)],
+                        backgroundColor: ['#3b82f6', '#10b981'],
+                        borderRadius: 6
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { beginAtZero: true, title: { display: true, text: 'Total GMV (Juta IDR)' } }
+                    }
+                }
+            });
+        }
+
+        // Render Raw Data Inspector Table
+        function renderRawTable() {
+            const tbody = document.getElementById('rawTableBody');
+            tbody.innerHTML = '';
+
+            rawDataset.forEach(row => {
+                const tr = document.createElement('tr');
+                tr.className = 'hover:bg-slate-50 transition';
+                tr.innerHTML = `
+                    <td class="p-3 font-mono text-slate-600">${row.order_tgl}</td>
+                    <td class="p-3 font-mono text-slate-600">${row.order_bulan}</td>
+                    <td class="p-3">${row.provinsi}</td>
+                    <td class="p-3 font-medium">${row.kota}</td>
+                    <td class="p-3 text-slate-600">${row.merk}</td>
+                    <td class="p-3 text-right font-mono">${row.jumlah}</td>
+                    <td class="p-3 text-right font-mono">Rp ${row.harga_item.toLocaleString('id-ID')}</td>
+                    <td class="p-3 text-right font-mono font-bold text-blue-600">Rp ${row.gmv.toLocaleString('id-ID')}</td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        function filterRawTable() {
+            const query = document.getElementById('tableSearchInput').value.toLowerCase();
+            const rows = document.querySelectorAll('#rawTableBody tr');
+            rows.forEach(row => {
+                const text = row.textContent.toLowerCase();
+                row.style.display = text.includes(query) ? '' : 'none';
+            });
+        }
+
+        function downloadCSV() {
+            if (rawDataset.length === 0) {
+                showCustomModal("Data Kosong", "Tidak ada data yang tersedia untuk diunduh.");
+                return;
+            }
+            let csvContent = "data:text/csv;charset=utf-8,order_tgl,provinsi,kota,merk,jumlah,harga_item,gmv\n";
+            rawDataset.forEach(r => {
+                csvContent += `${r.order_tgl},"${r.provinsi}","${r.kota}","${r.merk}",${r.jumlah},${r.harga_item},${r.gmv}\n`;
+            });
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement("a");
+            link.setAttribute("href", encodedUri);
+            link.setAttribute("download", "retail_sales_processed.csv");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
         function switchTab(tabName) {
             const btnVisual = document.getElementById('tabBtnVisual');
+            const btnAnalysis = document.getElementById('tabBtnAnalysis');
             const btnTable = document.getElementById('tabBtnTable');
+
             const contentVisual = document.getElementById('tabContentVisual');
+            const contentAnalysis = document.getElementById('tabContentAnalysis');
             const contentTable = document.getElementById('tabContentTable');
+
+            [btnVisual, btnAnalysis, btnTable].forEach(b => {
+                b.classList.remove('active-tab');
+                b.classList.add('text-slate-500');
+            });
+            [contentVisual, contentAnalysis, contentTable].forEach(c => c.classList.add('hidden'));
 
             if (tabName === 'visual') {
                 btnVisual.classList.add('active-tab');
                 btnVisual.classList.remove('text-slate-500');
-                btnTable.classList.remove('active-tab');
-                btnTable.classList.add('text-slate-500');
-
                 contentVisual.classList.remove('hidden');
-                contentTable.classList.add('hidden');
+            } else if (tabName === 'analysis') {
+                btnAnalysis.classList.add('active-tab');
+                btnAnalysis.classList.remove('text-slate-500');
+                contentAnalysis.classList.remove('hidden');
+                renderAnalysisTab();
             } else {
                 btnTable.classList.add('active-tab');
                 btnTable.classList.remove('text-slate-500');
-                btnVisual.classList.remove('active-tab');
-                btnVisual.classList.add('text-slate-500');
-
                 contentTable.classList.remove('hidden');
-                contentVisual.classList.add('hidden');
             }
         }
 
-        // Toast Notification
         function showToast(message) {
             const toast = document.createElement('div');
             toast.className = 'fixed bottom-4 right-4 bg-slate-900 text-white text-xs px-4 py-3 rounded-lg shadow-lg z-50 flex items-center gap-2 transition transform translate-y-2 opacity-0';
             toast.innerHTML = `<i class="fa-solid fa-circle-check text-emerald-400"></i> ${message}`;
             document.body.appendChild(toast);
 
-            setTimeout(() => {
-                toast.classList.remove('translate-y-2', 'opacity-0');
-            }, 10);
-
+            setTimeout(() => toast.classList.remove('translate-y-2', 'opacity-0'), 10);
             setTimeout(() => {
                 toast.classList.add('opacity-0');
                 setTimeout(() => toast.remove(), 300);
             }, 3000);
         }
 
-        // Initialize App on Window Load
         window.onload = function() {
             setupEventListeners();
             loadSampleData();
